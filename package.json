@@ -1,0 +1,24 @@
+{
+  "name": "resume",
+  "version": "1.0.0",
+  "description": "Personal resume project built using [JSON Resume](https://jsonresume.org/).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "resume-cli": "*",
+    "jsonresume-theme-stackoverflow": "*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mowcixo/resume.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mowcixo/resume/issues"
+  },
+  "homepage": "https://github.com/mowcixo/resume#readme"
+}

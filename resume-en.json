@@ -1,0 +1,292 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Moisés Gramary Barbosa",
+    "label": "Full Stack Tech Lead",
+    "image": "https://raw.githubusercontent.com/mowcixo/mowcixo/main/photo.jpg",
+    "email": "moigramary@gmail.com",
+    "phone": "+34 687800099",
+    "summary": "Tech enthusiast with 19+ years of experience crafting projects and leading project transformations. Self taught, always seeking for new technologies.",
+    "location": {
+      "countryCode": "ES",
+      "address": "Paradela 68A",
+      "city": "Moaña"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "mowcixo",
+        "url": "https://www.linkedin.com/in/ACoAAAILK8gBvaXNEfem2Qgex9NtAwo6gygpTgw/"
+      },
+      {
+        "url": "https://github.com/mowcixo",
+        "username": "mowcixo",
+        "network": "github"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Marosa",
+      "position": "Tech Lead",
+      "startDate": "2021-02-28",
+      "highlights": [
+        "Started the R&D department"
+      ],
+      "summary": "The company had no development department so they hire me to build a new department, taking charge of the two main projects delivered by consultancy companies.\n\nThe first 8 months my main responsability was to migrate the AWS deployments from the consultancy company tenant to Marosa's one, migrate the SCM to Marosa's GitHub account and plan the first year of development. From the first year and so on, I built a team of 6+ developers to convert the main project monolith into multiple interconnected microservices and improve the deployment to make it balanced and horizontal, using Java & Spring Boot as backend and Angular 11+ as frontend.",
+      "url": "https://www.linkedin.com/company/marosa/",
+      "location": "Vigo, Galicia, Spain"
+    },
+    {
+      "name": "Freelance (webBeta)",
+      "position": "Full-stack Developer",
+      "startDate": "2012-10-31",
+      "endDate": "2021-08-31",
+      "highlights": [
+        "Company cofounder"
+      ],
+      "summary": "Analyzing, building and handed out multiple projects for customers on different businesses like Sailing AR Maps applications, automotive applications, Mobile Games and Apps.\n\nAs the different customers preferences changed on any project I used multiple stacks: Java with Spring Boot, Android apps built with Kotlin, iOS apps built with ObjectiveC and Swift, PHP with Symfony framework, etcétera..."
+    },
+    {
+      "name": "GLS",
+      "position": "Full Stack Engineer",
+      "startDate": "2020-08-31",
+      "endDate": "2021-02-28",
+      "highlights": [
+        "Mantain and improve their internal tools"
+      ],
+      "summary": "As an international packaging company they have big amounts of data traffic each day, my day a day work was to improve data consumption of their intranet and search ways to speed up mailing and geopositional tooling. The tech stack of the company is ASP.NET for the backend and Knockout.js/Angular for the frontend.",
+      "url": "https://www.linkedin.com/company/gls/"
+    },
+    {
+      "name": "Imaweb (former Serinfer S.L.)",
+      "position": "Web Tech Lead",
+      "startDate": "2016-10-31",
+      "endDate": "2020-08-31",
+      "highlights": [],
+      "summary": "Responsible for restructuring and readiness for sale of SaaS project, written in Java/Scala (Play! Framework) related to the automotive sector.\n\nResponsible for architecture and development cycle of SaaS project, written in .NET Core 3.2/.NET 5 at the backend level and Angular, Flux... at the frontend level, related to the automotive sector.",
+      "url": "https://www.imaweb.com/",
+      "location": "Vigo, Galicia, Spain"
+    },
+    {
+      "name": "Marine Instruments",
+      "position": "Programmer analyst",
+      "startDate": "2009-06-30",
+      "endDate": "2012-09-30",
+      "highlights": [],
+      "summary": "Responsible for Intranet building and development, communication with Iridium satellite providers and analyze new R&D solutions to handle new company hardware products. The company has a multiple stack development department, using C++, .NET, NodeJS and Java to build and maintain distinct projects.",
+      "url": "https://www.marineinstruments.es/",
+      "location": "Nigrán, Galicia, Spain"
+    },
+    {
+      "name": "Imaweb (former Serinfer S.L.)",
+      "position": "Programmer analyst",
+      "startDate": "2008-09-30",
+      "endDate": "2009-06-30",
+      "highlights": [],
+      "summary": "Responsible for maintenance of the internal management system and undertake demand projects.",
+      "url": "https://www.imaweb.com/",
+      "location": "Vigo, Galicia, Spain"
+    },
+    {
+      "name": "Sincronize.com",
+      "position": "Tech Lead",
+      "startDate": "2003-10-31",
+      "endDate": "2008-09-30",
+      "highlights": [
+        "Company cofounder"
+      ],
+      "summary": "Build and mantain real state and ecommerce platforms. Both hybrid (desktop and web) applications, capable of working ofline and synchronize when online. Backend written in ASP.NET and plain JavaScript for backend environment."
+    }
+  ],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "IES Chan Do Monte",
+      "area": "Computing sciences",
+      "studyType": "Técnico en Explotación de Sistemas Informáticos",
+      "startDate": "2004-12-31",
+      "endDate": "2006-12-31",
+      "score": "Remarkable",
+      "courses": []
+    },
+    {
+      "institution": "CEAC",
+      "area": "Electric and electronic engineering",
+      "studyType": "Electronic technical",
+      "startDate": "2012-12-31",
+      "endDate": "2015-12-31",
+      "score": "Remarkable",
+      "courses": []
+    }
+  ],
+  "awards": [],
+  "certificates": [],
+  "publications": [
+    {
+      "name": "CSS3 introduction conference",
+      "publisher": "GDG Vigo",
+      "releaseDate": "2012-11-02",
+      "summary": "CSS3 introduction conference at UVIGO's Telecom E.T.S.E. for Vigo's Google Development Group.",
+      "url": "http://webbeta.es/slide/css3/#/intro"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Java Backend Development",
+      "level": "Master",
+      "keywords": [
+        "Java",
+        "Kotlin",
+        "Spring Boot",
+        "Play! Framework",
+        "MapStruct"
+      ]
+    },
+    {
+      "name": "PHP Backend Development",
+      "level": "Master",
+      "keywords": [
+        "Symfony",
+        "Laravel",
+        "Composer"
+      ]
+    },
+    {
+      "name": ".NET Backend Development",
+      "level": "Master",
+      "keywords": [
+        "C#",
+        "WebApi",
+        "AutoMapper",
+        "FluentValidator"
+      ]
+    },
+    {
+      "name": "Async development",
+      "level": "Master",
+      "keywords": [
+        "AMQP",
+        "CQRS",
+        "Rabbit MQ",
+        "Apache Kafka",
+        "AWS SQS",
+        "Azure Storage Queues",
+        "Azure Service Bus"
+      ]
+    },
+    {
+      "name": "Frontend",
+      "level": "Master",
+      "keywords": [
+        "Angular",
+        "NgDux",
+        "React",
+        "Redux"
+      ]
+    },
+    {
+      "name": "AWS System Architect",
+      "level": "Advanced",
+      "keywords": [
+        "SQS",
+        "S3",
+        "EC2",
+        "MSK",
+        "EKS",
+        "ECS"
+      ]
+    },
+    {
+      "name": "Other cloud systems architect",
+      "level": "Intermediate",
+      "keywords": [
+        "Google Cloud",
+        "Microsoft Azure"
+      ]
+    },
+    {
+      "name": "Mobile development",
+      "level": "Advanced",
+      "keywords": [
+        "Android",
+        "Kotlin",
+        "iOS",
+        "Swift",
+        "Objective C"
+      ]
+    },
+    {
+      "name": "Distributed environments",
+      "level": "Advanced",
+      "keywords": [
+        "Docker",
+        "Open Shift",
+        "Kubernetes"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "fluency": "Fluent Speaker",
+      "language": "English"
+    },
+    {
+      "fluency": "Fluent Speaker",
+      "language": "Portuguese"
+    },
+    {
+      "fluency": "Native Speaker",
+      "language": "Galician"
+    },
+    {
+      "fluency": "Native Speaker",
+      "language": "Spanish"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Sports",
+      "keywords": [
+        "Rugby",
+        "Futsal"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "name": "José Carmelo Masegosa Moreno",
+      "reference": "I have had the pleasure of working with Moisés on several complex mobility projects. He supported us as a Freelance consultant.\r\nIn addition to his great experience and technical background that was crucial for the success of these projects, his ability to work and predisposition, was essential for the tight delivery dates.\r\nHis adaptation to work remotely, oriented to planned objectives and coordinated with the rest of the team, it was excellent.\r\n\r\nThanks Moisés! ;)"
+    },
+    {
+      "name": "Roberto Fernandez",
+      "reference": "Moises was our CTO. I coud talk thousand of hours about all the knowledge/experience he has, but more important than this, is that is someone in you can trust. We didn´t know anything about HTML5, Javascript, PHP... but Moises always reccomended us the best solution for our project, even it wasnt the best option for him. He always put the interests of the proyect before his own interests, and that is something to remark because is not easy to find people like him.\r\n\r\nDefinetly it was a huge success counting with him for our project."
+    }
+  ],
+  "projects": [
+    {
+      "name": "webBeta NSerializer",
+      "description": "YML based serializer for .Net Core. Based on JMS serializer",
+      "url": "https://github.com/webbeta/NSerializer"
+    },
+    {
+      "name": "webBeta NSerializer ASP.NET Core module",
+      "description": "ASP.NET Core module for webBeta.NSerializer",
+      "url": "https://github.com/webbeta/NSerializer.AspNetCore"
+    },
+    {
+      "name": "webBeta Serializer",
+      "description": "Framework agnostic YAML based serializer for Java.",
+      "url": "https://github.com/webbeta/Serializer"
+    },
+    {
+      "name": "webBeta play-serializer",
+      "description": "Play Framework module for webBeta Serializer",
+      "url": "https://github.com/webbeta/play-serializer"
+    }
+  ],
+  "meta": {
+    "version": "v1.0.0",
+    "canonical": "https://github.com/jsonresume/resume-schema/blob/v1.0.0/schema.json"
+  }
+}
