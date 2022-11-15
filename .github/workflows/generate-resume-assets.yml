@@ -15,10 +15,14 @@ jobs:
         run: npm install
       - name: Copy theme to node modules
         run: cp -R jsonresume-theme-stackoverflow/ node_modules/
-      - name: Generate resume PDF
+      - name: Generate resume PDF - EN
         run: node node_modules/resume-cli/build/main.js export -r ./resume-en.json --theme=stackoverflow ./resume-en.pdf
-      - name: Generate resume HTML
+      - name: Generate resume HTML - EN
         run: node node_modules/resume-cli/build/main.js export -r ./resume-en.json --theme=stackoverflow ./resume-en.html
+      - name: Generate resume PDF - ES
+        run: node node_modules/resume-cli/build/main.js export -r ./resume-es.json --theme=stackoverflow ./resume-es.pdf
+      - name: Generate resume HTML - ES
+        run: node node_modules/resume-cli/build/main.js export -r ./resume-es.json --theme=stackoverflow ./resume-es.html
       - name: Get current date
         id: date
         run: echo "::set-output name=date::$(date +'%Y-%m-%d-%I-%M-%S')"
@@ -32,7 +36,7 @@ jobs:
           release_name: Release ${{ steps.date.outputs.date }}
           draft: false
           prerelease: false
-      - name: Upload resume asset PDF
+      - name: Upload resume asset PDF - EN
         uses: actions/upload-release-asset@v1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -41,7 +45,7 @@ jobs:
           asset_path: ./resume-en.pdf
           asset_name: resume-en.pdf
           asset_content_type: application/pdf
-      - name: Upload resume asset HTML
+      - name: Upload resume asset HTML - EN
         uses: actions/upload-release-asset@v1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -50,3 +54,27 @@ jobs:
           asset_path: ./resume-en.html
           asset_name: resume-en.html
           asset_content_type: text/html
+      - name: Upload resume asset PDF - ES
+        uses: actions/upload-release-asset@v1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          upload_url: ${{ steps.create_release.outputs.upload_url }} 
+          asset_path: ./resume-es.pdf
+          asset_name: resume-es.pdf
+          asset_content_type: application/pdf
+      - name: Upload resume asset HTML - ES
+        uses: actions/upload-release-asset@v1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          upload_url: ${{ steps.create_release.outputs.upload_url }} 
+          asset_path: ./resume-es.html
+          asset_name: resume-es.html
+          asset_content_type: text/html
+      - name: Preparate sites assets
+        run: mkdir build && mkdir build/assets && cp *.html build/ && cp *.pdf build/assets/
+      - name: Deploy 🚀
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          folder: build
