@@ -47,8 +47,8 @@ module.exports = {
     format: 'A4',
     pdfViewport: { width: 1920, height: 1280 },
     margin: {
-      top: '0.4in',
-      bottom: '0.4in',
+      top: '0.5in',
+      bottom: '0.5in',
       left: '0.4in',
       right: '0.4in',
     },
