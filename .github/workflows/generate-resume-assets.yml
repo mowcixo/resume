@@ -13,6 +13,8 @@ jobs:
           cache: 'npm'
       - name: Install json resume
         run: npm install
+      - name: Copy theme to node modules
+        run: cp -R jsonresume-theme-stackoverflow/ node_modules/
       - name: Generate resume PDF
         run: node node_modules/resume-cli/build/main.js export -r ./resume-en.json --theme=stackoverflow ./resume-en.pdf
       - name: Generate resume HTML
