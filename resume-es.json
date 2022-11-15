@@ -6,8 +6,7 @@
     "image": "https://raw.githubusercontent.com/mowcixo/mowcixo/main/photo.jpg",
     "email": "moigramary@gmail.com",
     "phone": "+34 687800099",
-    "url": "",
-    "summary": "Tech enthusiast with 19+ years of experience crafting projects and leading project transformations. Self taught, always seeking for new technologies.",
+    "summary": "Amante de la tecnología con más de 19 años de experiencia creando proyectos y liderando transformaciones de proyectos. Autodidacta, siempre en busca de nuevos retos y tecnologías.",
     "location": {
       "countryCode": "ES",
       "address": "Paradela 68A",
@@ -16,8 +15,13 @@
     "profiles": [
       {
         "network": "LinkedIn",
-        "username": "ACoAAAILK8gBvaXNEfem2Qgex9NtAwo6gygpTgw",
+        "username": "mowcixo",
         "url": "https://www.linkedin.com/in/ACoAAAILK8gBvaXNEfem2Qgex9NtAwo6gygpTgw/"
+      },
+      {
+        "url": "https://github.com/mowcixo",
+        "username": "mowcixo",
+        "network": "github"
       }
     ]
   },
@@ -26,12 +30,12 @@
       "name": "Marosa",
       "position": "Tech Lead",
       "startDate": "2021-02-28",
-      "endDate": "",
       "highlights": [
-        "Started the R&D department"
+        "Crear el departamento de I+D"
       ],
+      "summary": "La compañía no tenía un departamento de desarrollo, motivo por el cual me contrataron, para hacerme cargo de dos proyectos principales, entregados por consultorías, para seguir creando funcionalidades y manteniendo las existentes.\n\nLos primeros 8 meses, mi principal responsabilidad fue migrar los despliegues en AWS del tenant de la consultora, al tenant de Marosa, migrar el SCM a la cuenta de GitHub de Marosa y organizar el primer año de desarrollo. From the first year and so on, I built a team of 6+ developers to convert the main project monolith into multiple interconnected microservices and improve the deployment to make it balanced and horizontal, using Java & Spring Boot as backend and Angular 11+ as frontend.",
       "url": "https://www.linkedin.com/company/marosa/",
-      "location": "Vigo, España"
+      "location": "Vigo, Galicia, Spain"
     },
     {
       "name": "Freelance (webBeta)",
@@ -41,7 +45,7 @@
       "highlights": [
         "Company cofounder"
       ],
-      "url": ""
+      "summary": "Analyzing, building and handed out multiple projects for customers on different businesses like Sailing AR Maps applications, automotive applications, Mobile Games and Apps.\n\nAs the different customers preferences changed on any project I used multiple stacks: Java with Spring Boot, Android apps built with Kotlin, iOS apps built with ObjectiveC and Swift, PHP with Symfony framework, etcétera..."
     },
     {
       "name": "GLS",
@@ -62,7 +66,7 @@
       "highlights": [],
       "summary": "Responsible for restructuring and readiness for sale of SaaS project, written in Java/Scala (Play! Framework) related to the automotive sector.\n\nResponsible for architecture and development cycle of SaaS project, written in .NET Core 3.2/.NET 5 at the backend level and Angular, Flux... at the frontend level, related to the automotive sector.",
       "url": "https://www.imaweb.com/",
-      "location": "Vigo, Galicia / Galiza, Spain"
+      "location": "Vigo, Galicia, Spain"
     },
     {
       "name": "Marine Instruments",
@@ -72,7 +76,7 @@
       "highlights": [],
       "summary": "Responsible for Intranet building and development, communication with Iridium satellite providers and analyze new R&D solutions to handle new company hardware products. The company has a multiple stack development department, using C++, .NET, NodeJS and Java to build and maintain distinct projects.",
       "url": "https://www.marineinstruments.es/",
-      "location": "Ningrán, Galicia / Galiza, Spain"
+      "location": "Nigrán, Galicia, Spain"
     },
     {
       "name": "Imaweb (former Serinfer S.L.)",
@@ -82,7 +86,7 @@
       "highlights": [],
       "summary": "Responsible for maintenance of the internal management system and undertake demand projects.",
       "url": "https://www.imaweb.com/",
-      "location": "Vigo, Galicia / Galiza, Spain"
+      "location": "Vigo, Galicia, Spain"
     },
     {
       "name": "Sincronize.com",
@@ -120,17 +124,28 @@
   "certificates": [],
   "publications": [
     {
-      "name": "Charla introducción a CSS3",
+      "name": "CSS3 introduction conference",
       "publisher": "GDG Vigo",
       "releaseDate": "2012-11-02",
-      "summary": "Charla de introducción a CSS3 en la E.T.S.E. Telecomunicación de UVIGO para el GDG Vigo.",
+      "summary": "CSS3 introduction conference at UVIGO's Telecom E.T.S.E. for Vigo's Google Development Group.",
       "url": "http://webbeta.es/slide/css3/#/intro"
     }
   ],
   "skills": [
     {
+      "name": "Java Backend Development",
+      "level": "Master",
+      "keywords": [
+        "Java",
+        "Kotlin",
+        "Spring Boot",
+        "Play! Framework",
+        "MapStruct"
+      ]
+    },
+    {
       "name": "PHP Backend Development",
-      "level": "Expert",
+      "level": "Master",
       "keywords": [
         "Symfony",
         "Laravel",
@@ -138,19 +153,8 @@
       ]
     },
     {
-      "name": "Java Backend Development",
-      "level": "Expert",
-      "keywords": [
-        "Java",
-        "Kotlin",
-        "Spring Boot",
-        "Play Framework",
-        "MapStruct"
-      ]
-    },
-    {
       "name": ".NET Backend Development",
-      "level": "Expert",
+      "level": "Master",
       "keywords": [
         "C#",
         "WebApi",
@@ -160,18 +164,20 @@
     },
     {
       "name": "Async development",
-      "level": "Expert",
+      "level": "Master",
       "keywords": [
         "AMQP",
         "CQRS",
         "Rabbit MQ",
         "Apache Kafka",
-        "AWS SQS"
+        "AWS SQS",
+        "Azure Storage Queues",
+        "Azure Service Bus"
       ]
     },
     {
       "name": "Frontend",
-      "level": "Expert",
+      "level": "Master",
       "keywords": [
         "Angular",
         "NgDux",
@@ -181,7 +187,7 @@
     },
     {
       "name": "AWS System Architect",
-      "level": "Proficient",
+      "level": "Advanced",
       "keywords": [
         "SQS",
         "S3",
@@ -193,15 +199,15 @@
     },
     {
       "name": "Other cloud systems architect",
-      "level": "Competent",
+      "level": "Intermediate",
       "keywords": [
         "Google Cloud",
         "Microsoft Azure"
       ]
     },
     {
-      "name": "Mobile developer",
-      "level": "Proficient",
+      "name": "Mobile development",
+      "level": "Advanced",
       "keywords": [
         "Android",
         "Kotlin",
@@ -209,20 +215,29 @@
         "Swift",
         "Objective C"
       ]
+    },
+    {
+      "name": "Distributed environments",
+      "level": "Advanced",
+      "keywords": [
+        "Docker",
+        "Open Shift",
+        "Kubernetes"
+      ]
     }
   ],
   "languages": [
     {
-      "fluency": "Full Professional",
+      "fluency": "Fluent Speaker",
       "language": "English"
+    },
+    {
+      "fluency": "Fluent Speaker",
+      "language": "Portuguese"
     },
     {
       "fluency": "Native Speaker",
       "language": "Galician"
-    },
-    {
-      "fluency": "Full Professional",
-      "language": "Portuguese"
     },
     {
       "fluency": "Native Speaker",
@@ -241,14 +256,35 @@
   "references": [
     {
       "name": "José Carmelo Masegosa Moreno",
-      "reference": "He tenido el placer de trabajar con Moisés en varios proyectos complejos de movilidad. Nos apoyó como consultor Freelance.\r\nAdemás de su gran experiencia y bagaje técnico que resultó crucial para el éxito de estos proyectos, su capacidad de trabajo y predisposición, fue fundamental para las ajustadas fechas de entrega.\r\nSu adaptación al trabajo en remoto, orientado a los objetivos planificados y coordinado con el resto del equipo, fue excelente.\r\n\r\nGracias Moisés! ;)"
+      "reference": "I have had the pleasure of working with Moisés on several complex mobility projects. He supported us as a Freelance consultant.\r\nIn addition to his great experience and technical background that was crucial for the success of these projects, his ability to work and predisposition, was essential for the tight delivery dates.\r\nHis adaptation to work remotely, oriented to planned objectives and coordinated with the rest of the team, it was excellent.\r\n\r\nThanks Moisés! ;)"
     },
     {
       "name": "Roberto Fernandez",
       "reference": "Moises was our CTO. I coud talk thousand of hours about all the knowledge/experience he has, but more important than this, is that is someone in you can trust. We didn´t know anything about HTML5, Javascript, PHP... but Moises always reccomended us the best solution for our project, even it wasnt the best option for him. He always put the interests of the proyect before his own interests, and that is something to remark because is not easy to find people like him.\r\n\r\nDefinetly it was a huge success counting with him for our project."
     }
   ],
-  "projects": [],
+  "projects": [
+    {
+      "name": "webBeta NSerializer",
+      "description": "YML based serializer for .Net Core. Based on JMS serializer",
+      "url": "https://github.com/webbeta/NSerializer"
+    },
+    {
+      "name": "webBeta NSerializer ASP.NET Core module",
+      "description": "ASP.NET Core module for webBeta.NSerializer",
+      "url": "https://github.com/webbeta/NSerializer.AspNetCore"
+    },
+    {
+      "name": "webBeta Serializer",
+      "description": "Framework agnostic YAML based serializer for Java.",
+      "url": "https://github.com/webbeta/Serializer"
+    },
+    {
+      "name": "webBeta play-serializer",
+      "description": "Play Framework module for webBeta Serializer",
+      "url": "https://github.com/webbeta/play-serializer"
+    }
+  ],
   "meta": {
     "version": "v1.0.0",
     "canonical": "https://github.com/jsonresume/resume-schema/blob/v1.0.0/schema.json"
