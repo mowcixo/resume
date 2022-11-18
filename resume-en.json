@@ -45,7 +45,7 @@
       "highlights": [
         "Company cofounder"
       ],
-      "summary": "Analyzing, building and handed out multiple projects for customers on different businesses like Sailing AR Maps applications, automotive applications, Mobile Games and Apps.\n\nAs the different customers preferences changed on any project I used multiple stacks: Java with Spring Boot, Android apps built with Kotlin, iOS apps built with ObjectiveC and Swift, PHP with Symfony framework, etcétera..."
+      "summary": "Analyzing, building and handed out multiple projects for customers on different businesses like Sailing AR Maps applications, automotive applications, Mobile Games and Apps.\n\nAs the different customers preferences changed on any project we used multiple stacks: Java with Spring Boot, Android apps built with Kotlin, iOS apps built with ObjectiveC and Swift, PHP with Symfony framework, etcetera... We also offered training in new technologies to employees of development companies such as Prodware."
     },
     {
       "name": "GLS",
@@ -63,8 +63,10 @@
       "position": "Web Tech Lead",
       "startDate": "2016-10-31",
       "endDate": "2020-08-31",
-      "highlights": [],
-      "summary": "Responsible for restructuring and readiness for sale of SaaS project, written in Java/Scala (Play! Framework) related to the automotive sector.\n\nResponsible for architecture and development cycle of SaaS project, written in .NET Core 3.2/.NET 5 at the backend level and Angular, Flux... at the frontend level, related to the automotive sector.",
+      "highlights": [
+        "Created from scratch the company's first project with a completely horizontal architecture."
+      ],
+      "summary": "Responsible for restructuring and readiness for sale of SaaS project, written in Java/Scala (Play! Framework).\n\nResponsible for architecture and development cycle of SaaS project, written in .NET Core 3.2/.NET 5 at the backend level and Angular with effect architecture using NgDux at the frontend level. All projects were related to the automotive sector.",
       "url": "https://www.imaweb.com/",
       "location": "Vigo, Galicia, Spain"
     },
@@ -73,8 +75,10 @@
       "position": "Programmer analyst",
       "startDate": "2009-06-30",
       "endDate": "2012-09-30",
-      "highlights": [],
-      "summary": "Responsible for Intranet building and development, communication with Iridium satellite providers and analyze new R&D solutions to handle new company hardware products. The company has a multiple stack development department, using C++, .NET, NodeJS and Java to build and maintain distinct projects.",
+      "highlights": [
+        "Accelerated the way to communicate with satellite providers, improving the satellitary devices setup from 50 devices per week to 500+."
+      ],
+      "summary": "Responsible for Intranet building and development, communication with Iridium satellite providers and analyze new R&D solutions to handle new company hardware products. The company has a multiple stack development department, using C++, .NET, NodeJS and Java to build and maintain different projects.",
       "url": "https://www.marineinstruments.es/",
       "location": "Nigrán, Galicia, Spain"
     },
@@ -83,8 +87,10 @@
       "position": "Programmer analyst",
       "startDate": "2008-09-30",
       "endDate": "2009-06-30",
-      "highlights": [],
-      "summary": "Responsible for maintenance of the internal management system and undertake demand projects.",
+      "highlights": [
+        "Built from scratch an elearning platform."
+      ],
+      "summary": "Responsible for maintenance of the internal management system and undertake demand projects all related to automotive sector.",
       "url": "https://www.imaweb.com/",
       "location": "Vigo, Galicia, Spain"
     },
@@ -94,9 +100,9 @@
       "startDate": "2003-10-31",
       "endDate": "2008-09-30",
       "highlights": [
-        "Company cofounder"
+        "Company cofounder, reached 300+ customers."
       ],
-      "summary": "Build and mantain real state and ecommerce platforms. Both hybrid (desktop and web) applications, capable of working ofline and synchronize when online. Backend written in ASP.NET and plain JavaScript for backend environment."
+      "summary": "Build and mantain real state and ecommerce platforms. Both hybrid (desktop and web) applications, capable of working ofline and synchronize when online. Backend written in ASP.NET and plain JavaScript for frontend environment."
     }
   ],
   "volunteer": [],
@@ -148,6 +154,7 @@
       "level": "Master",
       "keywords": [
         "Symfony",
+        "Doctrine ORM",
         "Laravel",
         "Composer"
       ]
@@ -157,6 +164,9 @@
       "level": "Master",
       "keywords": [
         "C#",
+        "NHibernate",
+        "Entity Framework",
+        "WCF",
         "WebApi",
         "AutoMapper",
         "FluentValidator"
@@ -182,7 +192,8 @@
         "Angular",
         "NgDux",
         "React",
-        "Redux"
+        "Redux",
+        "Vue.js"
       ]
     },
     {
@@ -213,7 +224,7 @@
         "Kotlin",
         "iOS",
         "Swift",
-        "Objective C"
+        "ObjectiveC"
       ]
     },
     {
