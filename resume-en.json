@@ -254,19 +254,23 @@
   ],
   "languages": [
     {
-      "fluency": "Fluent Speaker",
+      "fluency": "fluent",
+      "fluencyDisplay": "Fluent Speaker",
       "language": "English"
     },
     {
-      "fluency": "Fluent Speaker",
+      "fluency": "fluent",
+      "fluencyDisplay": "Fluent Speaker",
       "language": "Portuguese"
     },
     {
-      "fluency": "Native Speaker",
+      "fluency": "native",
+      "fluencyDisplay": "Native Speaker",
       "language": "Galician"
     },
     {
-      "fluency": "Native Speaker",
+      "fluency": "native",
+      "fluencyDisplay": "Native Speaker",
       "language": "Spanish"
     }
   ],
