@@ -55,7 +55,7 @@
       "highlights": [
         "Mantain and improve their internal tools"
       ],
-      "summary": "As an international packaging company they have big amounts of data traffic each day, my day a day work was to improve data consumption of their intranet and search ways to speed up mailing and transporters geopositioning tooling. The tech stack of the company is ASP.NET for the backend and Knockout.js/Angular for the frontend.",
+      "summary": "As an international packaging company they have big amounts of data traffic each day, my day a day work was to improve data consumption of their intranet and search ways to speed up mailing and transporters geopositioning tooling.\n\nThe tech stack of the company is ASP.NET for the backend and Knockout.js/Angular for the frontend.",
       "url": "https://www.linkedin.com/company/gls/"
     },
     {
@@ -254,22 +254,22 @@
   ],
   "languages": [
     {
-      "fluency": "fluent",
+      "fluency": "fluent speaker",
       "fluencyDisplay": "Fluent Speaker",
       "language": "English"
     },
     {
-      "fluency": "fluent",
+      "fluency": "fluent speaker",
       "fluencyDisplay": "Fluent Speaker",
       "language": "Portuguese"
     },
     {
-      "fluency": "native",
+      "fluency": "native speaker",
       "fluencyDisplay": "Native Speaker",
       "language": "Galician"
     },
     {
-      "fluency": "native",
+      "fluency": "native speaker",
       "fluencyDisplay": "Native Speaker",
       "language": "Spanish"
     }
