@@ -254,20 +254,24 @@
   ],
   "languages": [
     {
-      "fluency": "Fluent Speaker",
-      "language": "English"
+      "fluency": "fluent",
+      "fluencyDisplay": "Fluido",
+      "language": "Inglés"
     },
     {
-      "fluency": "Fluent Speaker",
-      "language": "Portuguese"
+      "fluency": "fluent",
+      "fluencyDisplay": "Fluido",
+      "language": "Portugués"
     },
     {
-      "fluency": "Native Speaker",
-      "language": "Galician"
+      "fluency": "native",
+      "fluencyDisplay": "Nativo",
+      "language": "Gallego"
     },
     {
-      "fluency": "Native Speaker",
-      "language": "Spanish"
+      "fluency": "native",
+      "fluencyDisplay": "Nativo",
+      "language": "Español"
     }
   ],
   "interests": [
@@ -282,11 +286,11 @@
   "references": [
     {
       "name": "José Carmelo Masegosa Moreno",
-      "reference": "I have had the pleasure of working with Moisés on several complex mobility projects. He supported us as a Freelance consultant.\r\nIn addition to his great experience and technical background that was crucial for the success of these projects, his ability to work and predisposition, was essential for the tight delivery dates.\r\nHis adaptation to work remotely, oriented to planned objectives and coordinated with the rest of the team, it was excellent.\r\n\r\nThanks Moisés! ;)"
+      "reference": "He tenido el placer de trabajar con Moisés en varios proyectos complejos de movilidad. Nos apoyó como consultor Freelance.\n\nAdemás de su gran experiencia y bagaje técnico que resultó crucial para el éxito de estos proyectos, su capacidad de trabajo y predisposición, fue fundamental para las ajustadas fechas de entrega.\n\nSu adaptación al trabajo en remoto, orientado a los objetivos planificados y coordinado con el resto del equipo, fue excelente.\n\nGracias Moisés! ;)"
     },
     {
       "name": "Roberto Fernandez",
-      "reference": "Moises was our CTO. I coud talk thousand of hours about all the knowledge/experience he has, but more important than this, is that is someone in you can trust. We didn´t know anything about HTML5, Javascript, PHP... but Moises always reccomended us the best solution for our project, even it wasnt the best option for him. He always put the interests of the proyect before his own interests, and that is something to remark because is not easy to find people like him.\r\n\r\nDefinetly it was a huge success counting with him for our project."
+      "reference": "Moisés era nuestro CTO. Podría hablar miles de horas sobre todo el conocimiento/experiencia que tiene, pero más importante que esto, es que es alguien en quien puedes confiar. Nosotros no sabíamos nada de HTML5, Javascript, PHP... pero Moisés siempre nos recomendó la mejor solución para nuestro proyecto, aunque no fuera la mejor opción para él. Siempre antepuso los intereses del proyecto a los suyos propios, y eso es algo a destacar porque no es fácil encontrar gente como él.\n\nDefinitivamente fue un gran éxito contar con él para nuestro proyecto."
     }
   ],
   "projects": [
