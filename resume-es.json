@@ -64,31 +64,31 @@
       "startDate": "2016-10-31",
       "endDate": "2020-08-31",
       "highlights": [
-        "Creado desde cero el primer proyecto con arquitectura horizontal de la empresa."
+        "Crear desde cero el primer proyecto con arquitectura horizontal de la empresa."
       ],
-      "summary": "Responsible for restructuring and readiness for sale of SaaS project, written in Java/Scala (Play! Framework).\n\nResponsible for architecture and development cycle of SaaS project, written in .NET Core 3.2/.NET 5 at the backend level and Angular with effect architecture using NgDux at the frontend level. All projects were related to the automotive sector.",
+      "summary": "Responsable de la reestructuración y puesta a punto para venta de un proyecto SaaS, escrito en Java/Scala (Play! Framework).\n\nResponsable de la arquitectura y ciclo de un proyecto SaaS, escrito en .NET Core 3.2/.NET 5 en el entorno backend y Angular con arquitectura de efectos usando NgDux en el entorno frontend. Todos los proyectos relacionados con el sector automovilístico.",
       "url": "https://www.imaweb.com/",
       "location": "Vigo, Galicia, Spain"
     },
     {
       "name": "Marine Instruments",
-      "position": "Programmer analyst",
+      "position": "Analista programador",
       "startDate": "2009-06-30",
       "endDate": "2012-09-30",
       "highlights": [
-        "Accelerated the way to communicate with satellite providers, improving the satellitary devices setup from 50 devices per week to 500+."
+        "Aceleré la comunicación con los proveedores satelitarios, mejorando el alta de los dispositivos satelitarios de 50 por semana a más de 500."
       ],
-      "summary": "Responsible for Intranet building and development, communication with Iridium satellite providers and analyze new R&D solutions to handle new company hardware products. The company has a multiple stack development department, using C++, .NET, NodeJS and Java to build and maintain different projects.",
+      "summary": "Responsable de la creación y desarrollo de la Intranet, comunicación con los proveedores satelitarios de Iridium y analizar nuevas soluciones I+D para manejar nuevos productos hardware de la compañía.\n\nLa compañía tiene múltiples stacks tecnológicos en el departamento de desarrollo, usando C++, .NET, NodeJS y Java para crear y mantener diferentes proyectos.",
       "url": "https://www.marineinstruments.es/",
       "location": "Nigrán, Galicia, Spain"
     },
     {
       "name": "Imaweb (former Serinfer S.L.)",
-      "position": "Programmer analyst",
+      "position": "Analista programador",
       "startDate": "2008-09-30",
       "endDate": "2009-06-30",
       "highlights": [
-        "Built from scratch an elearning platform."
+        "Creé desde cero una plataforma de elearning."
       ],
       "summary": "Responsable del mantenimiento del sistema de gestión interna y de abordar proyectos bajo demanda, todos relacionados con el sector automovilístico.",
       "url": "https://www.imaweb.com/",
@@ -254,23 +254,23 @@
   ],
   "languages": [
     {
-      "fluency": "fluent",
+      "fluency": "fluent speaker",
       "fluencyDisplay": "Fluido",
       "language": "Inglés"
     },
     {
-      "fluency": "fluent",
+      "fluency": "fluent speaker",
       "fluencyDisplay": "Fluido",
       "language": "Portugués"
     },
     {
-      "fluency": "native",
-      "fluencyDisplay": "Nativo",
+      "fluency": "native speaker",
+      "fluencyDisplay": "Lengua materna",
       "language": "Gallego"
     },
     {
-      "fluency": "native",
-      "fluencyDisplay": "Nativo",
+      "fluency": "native speaker",
+      "fluencyDisplay": "Lengua materna",
       "language": "Español"
     }
   ],
