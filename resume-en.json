@@ -39,7 +39,7 @@
     },
     {
       "name": "Freelance (webBeta)",
-      "position": "Full-stack Developer",
+      "position": "Full Stack Engineer",
       "startDate": "2012-10-31",
       "endDate": "2021-08-31",
       "highlights": [
@@ -55,7 +55,7 @@
       "highlights": [
         "Mantain and improve their internal tools"
       ],
-      "summary": "As an international packaging company they have big amounts of data traffic each day, my day a day work was to improve data consumption of their intranet and search ways to speed up mailing and geopositional tooling. The tech stack of the company is ASP.NET for the backend and Knockout.js/Angular for the frontend.",
+      "summary": "As an international packaging company they have big amounts of data traffic each day, my day a day work was to improve data consumption of their intranet and search ways to speed up mailing and transporters geopositioning tooling. The tech stack of the company is ASP.NET for the backend and Knockout.js/Angular for the frontend.",
       "url": "https://www.linkedin.com/company/gls/"
     },
     {
@@ -64,7 +64,7 @@
       "startDate": "2016-10-31",
       "endDate": "2020-08-31",
       "highlights": [
-        "Created from scratch the company's first project with a completely horizontal architecture."
+        "Created from scratch the company's first project with an horizontal architecture."
       ],
       "summary": "Responsible for restructuring and readiness for sale of SaaS project, written in Java/Scala (Play! Framework).\n\nResponsible for architecture and development cycle of SaaS project, written in .NET Core 3.2/.NET 5 at the backend level and Angular with effect architecture using NgDux at the frontend level. All projects were related to the automotive sector.",
       "url": "https://www.imaweb.com/",
@@ -100,9 +100,9 @@
       "startDate": "2003-10-31",
       "endDate": "2008-09-30",
       "highlights": [
-        "Company cofounder, reached 300+ customers."
+        "Company cofounder."
       ],
-      "summary": "Build and mantain real state and ecommerce platforms. Both hybrid (desktop and web) applications, capable of working ofline and synchronize when online. Backend written in ASP.NET and plain JavaScript for frontend environment."
+      "summary": "Build and mantain real state and ecommerce platforms. Both hybrid (desktop and web) applications, capable of working offline and synchronize when online. Backend written in ASP.NET and plain JavaScript for frontend environment."
     }
   ],
   "volunteer": [],
@@ -114,7 +114,9 @@
       "startDate": "2004-12-31",
       "endDate": "2006-12-31",
       "score": "Remarkable",
-      "courses": []
+      "courses": [
+        "Installation, operation and maintenance of local networks, computer systems, computer and corporate applications and single-user and multi-user operating systems. Operations with user and corporate databases, installation and maintenance of internal services, maintenance of information portals."
+      ]
     },
     {
       "institution": "CEAC",
@@ -213,7 +215,8 @@
       "level": "Intermediate",
       "keywords": [
         "Google Cloud",
-        "Microsoft Azure"
+        "Microsoft Azure",
+        "Firebase"
       ]
     },
     {
@@ -234,6 +237,18 @@
         "Docker",
         "Open Shift",
         "Kubernetes"
+      ]
+    },
+    {
+      "name": "SCRUM Master",
+      "level": "Advanced",
+      "keywords": [
+        "SCRUM",
+        "Kanban",
+        "Jira",
+        "Confluence",
+        "Kanbanize",
+        "Azure DevOps"
       ]
     }
   ],
@@ -292,11 +307,12 @@
     },
     {
       "name": "webBeta play-serializer",
-      "description": "Play Framework module for webBeta Serializer",
+      "description": "Play! Framework module for webBeta Serializer",
       "url": "https://github.com/webbeta/play-serializer"
     }
   ],
   "meta": {
+    "language": "en",
     "version": "v1.0.0",
     "canonical": "https://github.com/jsonresume/resume-schema/blob/v1.0.0/schema.json"
   }
