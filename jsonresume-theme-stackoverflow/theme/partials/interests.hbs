@@ -1,7 +1,8 @@
 {{#if resume.interests.length}}
 <section class="section">
   <header>
-    <h2 class='section-title' class='section-title'>Interests</h2>
+    <h2 class='section-title' class='section-title'>{{#if (eq resume.meta.language "en")}}Interests{{else}}Intereses{{/if}}
+    </h2>
   </header>
   <section id="interests">
     {{#each resume.interests}}
