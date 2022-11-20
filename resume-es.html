@@ -351,13 +351,19 @@ section .location {
   font-weight: 600;
 }
 
-.company::before,
-.institution::before,
-.organization::before,
-.awarder::before {
+.company.en::before,
+.institution.en::before,
+.organization.en::before,
+.awarder.en::before {
   content: "at ";
 }
 
+.company.es::before,
+.institution.es::before,
+.organization.es::before,
+.awarder.es::before {
+  content: "en ";
+}
 .company,
 .institution,
 .organization,
@@ -389,7 +395,6 @@ section .location {
   color: #3e6d8e;
   background-color: #dfeaf1;
   border: 0 solid #dfeaf1;
-  white-space: nowrap;
 }
 
 .keywords li:hover,
@@ -666,12 +671,18 @@ section .location {
   .item-count {
     display: none;
   }
-  .company::before,
-  .institution::before,
-  .organization::before,
-  .awarder::before {
+    .company.en::before,
+    .institution.en::before,
+    .organization.en::before,
+    .awarder.en::before {
     content: "at ";
   }
+        .company.es::before,
+        .institution.es::before,
+        .organization.es::before,
+        .awarder.es::before {
+          content: "en ";
+        }
   .main-summary {
     padding: 0;
     background: transparent;
@@ -1017,7 +1028,7 @@ section .location {
               <span class="endDate">- Presente</span>
             </div>
             <div class="position">Tech Lead</div>
-            <div class="company">Marosa</div>
+            <div class="company ">Marosa</div>
           </header>
     
           <span class="fas fa-map-marker-alt"></span>
@@ -1039,7 +1050,7 @@ section .location {
               <span class="endDate">- ago. 2021</span>
             </div>
             <div class="position">Desarrollador Full Stack</div>
-            <div class="company">Freelance (webBeta)</div>
+            <div class="company ">Freelance (webBeta)</div>
           </header>
     
            <div class="item" id="work-item">
@@ -1059,7 +1070,7 @@ section .location {
               <span class="endDate">- feb. 2021</span>
             </div>
             <div class="position">Desarrollador Full Stack</div>
-            <div class="company">GLS</div>
+            <div class="company ">GLS</div>
           </header>
     
            <div class="item" id="work-item">
@@ -1079,7 +1090,7 @@ section .location {
               <span class="endDate">- ago. 2020</span>
             </div>
             <div class="position">Tech Lead Web</div>
-            <div class="company">Imaweb (former Serinfer S.L.)</div>
+            <div class="company ">Imaweb (former Serinfer S.L.)</div>
           </header>
     
           <span class="fas fa-map-marker-alt"></span>
@@ -1101,7 +1112,7 @@ section .location {
               <span class="endDate">- sep. 2012</span>
             </div>
             <div class="position">Analista programador</div>
-            <div class="company">Marine Instruments</div>
+            <div class="company ">Marine Instruments</div>
           </header>
     
           <span class="fas fa-map-marker-alt"></span>
@@ -1123,7 +1134,7 @@ section .location {
               <span class="endDate">- jun. 2009</span>
             </div>
             <div class="position">Analista programador</div>
-            <div class="company">Imaweb (former Serinfer S.L.)</div>
+            <div class="company ">Imaweb (former Serinfer S.L.)</div>
           </header>
     
           <span class="fas fa-map-marker-alt"></span>
@@ -1145,7 +1156,7 @@ section .location {
               <span class="endDate">- sep. 2008</span>
             </div>
             <div class="position">Tech Lead</div>
-            <div class="company">Sincronize.com</div>
+            <div class="company ">Sincronize.com</div>
           </header>
     
            <div class="item" id="work-item">
@@ -1233,7 +1244,7 @@ section .location {
               <div class="area">
                 Informática
               </div>
-              <div class="institution">
+              <div class="institution ">
                 IES Chan Do Monte
               </div>
             </div>
@@ -1264,7 +1275,7 @@ section .location {
               <div class="area">
                 Ingeniería eléctrica y electrónica
               </div>
-              <div class="institution">
+              <div class="institution ">
                 CEAC
               </div>
             </div>
