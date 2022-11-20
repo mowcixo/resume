@@ -19,7 +19,7 @@
             {{position}}
           </div>
           {{/if}}
-          <div class="organization {{resume.meta.language}}">
+          <div class="organization {{@root.resume.meta.language}}">
             {{organization}}
           </div>
         </div>
@@ -35,7 +35,7 @@
           </span>
           {{else}}
           <span class="endDate">
-            - {{#if (eq resume.meta.language "en")}}Current{{else}}Presente{{/if}}
+            - {{#if (eq @root.resume.meta.language "en")}}Current{{else}}Presente{{/if}}
           </span>
           {{/if}}
         </div>
