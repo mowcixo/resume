@@ -343,13 +343,19 @@ section .location {
   font-weight: 600;
 }
 
-.company::before,
-.institution::before,
-.organization::before,
-.awarder::before {
+.company.en::before,
+.institution.en::before,
+.organization.en::before,
+.awarder.en::before {
   content: "at ";
 }
 
+.company.es::before,
+.institution.es::before,
+.organization.es::before,
+.awarder.es::before {
+  content: "en ";
+}
 .company,
 .institution,
 .organization,
@@ -381,7 +387,6 @@ section .location {
   color: #3e6d8e;
   background-color: #dfeaf1;
   border: 0 solid #dfeaf1;
-  white-space: nowrap;
 }
 
 .keywords li:hover,
@@ -658,12 +663,18 @@ section .location {
   .item-count {
     display: none;
   }
-  .company::before,
-  .institution::before,
-  .organization::before,
-  .awarder::before {
+    .company.en::before,
+    .institution.en::before,
+    .organization.en::before,
+    .awarder.en::before {
     content: "at ";
   }
+        .company.es::before,
+        .institution.es::before,
+        .organization.es::before,
+        .awarder.es::before {
+          content: "en ";
+        }
   .main-summary {
     padding: 0;
     background: transparent;
