@@ -1,7 +1,8 @@
 {{#if resume.work.length}}
 <section class="section">
   <header>
-    <h2 class='section-title'>Work Experience <span class="item-count">({{resume.work.length}})</span></h2>
+    <h2 class='section-title'>{{#if (eq resume.meta.language "en")}}Work experience{{else}}Experiencia laboral{{/if}} <span
+        class="item-count">({{resume.work.length}})</span></h2>
   </header>
 
   <section id="work">
