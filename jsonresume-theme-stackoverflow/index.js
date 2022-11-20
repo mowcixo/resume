@@ -10,12 +10,9 @@ const { paragraphSplit } = require(join(HELPERS, 'paragraph-split.js'));
 const { toLowerCase } = require(join(HELPERS, 'to-lower-case.js'));
 const { spaceToDash } = require(join(HELPERS, 'space-to-dash.js'));
 
-const { MY, Y, DMY } = dateHelpers;
+const { MY, Y, DMY, MY_es, Y_es, DMY_es } = dateHelpers;
 
 Handlebars.registerHelper('birthDate', birthDate);
-Handlebars.registerHelper('MY', MY);
-Handlebars.registerHelper('Y', Y);
-Handlebars.registerHelper('DMY', DMY);
 Handlebars.registerHelper('paragraphSplit', paragraphSplit);
 Handlebars.registerHelper('toLowerCase', toLowerCase);
 Handlebars.registerHelper('spaceToDash', spaceToDash);
@@ -28,6 +25,10 @@ Handlebars.registerHelper('eq', function () {
 });
 
 function render(resume) {
+  Handlebars.registerHelper('MY', resume.meta.language === 'en' ? MY : MY_es);
+  Handlebars.registerHelper('Y', resume.meta.language === 'en' ? Y : Y_es);
+  Handlebars.registerHelper('DMY', resume.meta.language === 'en' ? DMY : DMY_es);
+
   const css = readFileSync(`${__dirname}/style.css`, 'utf-8');
   const tpl = readFileSync(`${__dirname}/resume.hbs`, 'utf-8');
   const partialsDir = join(__dirname, 'theme/partials');
