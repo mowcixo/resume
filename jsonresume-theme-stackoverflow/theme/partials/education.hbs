@@ -41,7 +41,7 @@
           </span>
           {{else}}
           <span class="endDate">
-          - Current
+          - {{#if (eq resume.meta.language "en")}}Current{{else}}Presente{{/if}}
           </span>
           {{/if}}
         </div>
