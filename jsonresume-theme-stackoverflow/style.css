@@ -763,8 +763,12 @@ section .location {
     margin: 0.5em 0 0 0;
   }
 
-  ul.keywords::before {
+  ul.keywords.en::before {
     content: "Skills acquired: ";
+  }
+
+  ul.keywords.es::before {
+    content: "Aptitudes adquiridas: ";
   }
 
   #skills .keywords::before {
@@ -776,8 +780,12 @@ section .location {
     padding: 0;
   }
 
-  ul.courses::before {
+  ul.courses.en::before {
     content: "Major courses: ";
+  }
+
+  ul.courses.es::before {
+    content: "Cursos principales: ";
   }
 
   ul.keywords li:last-of-type::after,

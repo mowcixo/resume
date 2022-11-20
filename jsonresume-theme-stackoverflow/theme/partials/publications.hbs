@@ -26,7 +26,7 @@
           {{/if}}
           {{#if publisher}}
           <span class="publisher">
-            in {{publisher}}
+            {{#if (eq @root.resume.meta.language "en")}}in{{else}}en{{/if}} {{publisher}}
           </span>
           {{/if}}
         </div>
@@ -37,7 +37,7 @@
         {{/if}}
       </header>
       {{#if keywords.length}}
-      <ul class="keywords">
+      <ul class="keywords {{@root.resume.meta.languages}}">
         {{#each keywords}}
         <li>{{.}}</li>
         {{/each}}

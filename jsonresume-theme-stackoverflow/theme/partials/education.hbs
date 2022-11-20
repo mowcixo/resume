@@ -63,7 +63,7 @@
       {{/location}}
 
       {{#if courses.length}}
-      <ul class="courses">
+      <ul class="courses {{@root.resume.meta.languages}}">
         {{#each courses}}
         <li>{{.}}</li>
         {{/each}}
