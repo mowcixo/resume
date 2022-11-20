@@ -41,7 +41,7 @@
         <span class="fas fa-external-link-alt"></span>
         <a target="_blank" href="{{website}}">{{website}}</a>
       </span> {{/if}} {{#if keywords.length}}
-      <ul class="keywords">
+      <ul class="keywords {{@root.resume.meta.languages}}">
         {{#each keywords}}
         <li>{{.}}</li>
         {{/each}}
