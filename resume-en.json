@@ -149,7 +149,8 @@
         "Kotlin",
         "Spring Boot",
         "Play! Framework",
-        "MapStruct"
+        "MapStruct",
+        "Hibernate"
       ]
     },
     {
