@@ -78,7 +78,7 @@
       "highlights": [
         "Aceleré la comunicación con los proveedores satelitarios, mejorando el alta de los dispositivos satelitarios de 50 por semana a más de 500."
       ],
-      "summary": "Responsable de la creación y desarrollo de la Intranet, comunicación con los proveedores satelitarios de Iridium y analizar nuevas soluciones I+D para manejar nuevos productos hardware de la compañía.\n\nLa compañía tiene múltiples stacks tecnológicos en el departamento de desarrollo, usando C++, .NET, NodeJS y Java para crear y mantener diferentes proyectos.",
+      "summary": "Responsable de la creación y desarrollo de la Intranet, comunicación con los proveedores satelitarios de Iridium y analizar nuevas soluciones I+D para manejar nuevos productos hardware de la compañía.\n\nLa compañía tiene múltiples stacks tecnológicos en el departamento de desarrollo, usando C++, .NET, Node.js y Java para crear y mantener diferentes proyectos.",
       "url": "https://www.marineinstruments.es/",
       "location": "Nigrán, Galicia, Spain"
     },
@@ -153,14 +153,15 @@
       ]
     },
     {
-      "name": "Desarrollo PHP Backend",
-      "level": "Master",
-      "levelDisplay": "Experto",
+      "name": "Desarrollo Node.js Backend",
+      "level": "Intermediate",
+      "levelDisplay": "Nivel intermedio",
       "keywords": [
-        "Symfony",
-        "Doctrine ORM",
-        "Laravel",
-        "Composer"
+        "Node.js",
+        "Express",
+        "NestJS",
+        "Next.js",
+        "TypeORM"
       ]
     },
     {
@@ -175,6 +176,17 @@
         "WebApi",
         "AutoMapper",
         "FluentValidator"
+      ]
+    },
+    {
+      "name": "Desarrollo PHP Backend",
+      "level": "Master",
+      "levelDisplay": "Experto",
+      "keywords": [
+        "Symfony",
+        "Doctrine ORM",
+        "Laravel",
+        "Composer"
       ]
     },
     {
