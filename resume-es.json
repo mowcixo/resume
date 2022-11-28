@@ -153,18 +153,6 @@
       ]
     },
     {
-      "name": "Desarrollo Node.js Backend",
-      "level": "Intermediate",
-      "levelDisplay": "Nivel intermedio",
-      "keywords": [
-        "Node.js",
-        "Express",
-        "NestJS",
-        "Next.js",
-        "TypeORM"
-      ]
-    },
-    {
       "name": "Desarrollo .NET Backend",
       "level": "Master",
       "levelDisplay": "Experto",
@@ -176,6 +164,18 @@
         "WebApi",
         "AutoMapper",
         "FluentValidator"
+      ]
+    },
+    {
+      "name": "Desarrollo Node.js Backend",
+      "level": "Intermediate",
+      "levelDisplay": "Nivel intermedio",
+      "keywords": [
+        "Node.js",
+        "Express",
+        "NestJS",
+        "Next.js",
+        "TypeORM"
       ]
     },
     {
