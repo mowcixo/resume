@@ -28,8 +28,9 @@
   "work": [
     {
       "name": "Marosa",
-      "position": "Tech Lead",
+      "position": "CTO",
       "startDate": "2021-02-28",
+      "endDate": "2023-01-08",
       "highlights": [
         "Crear el departamento de I+D"
       ],
@@ -38,7 +39,7 @@
       "location": "Vigo, Galicia, Spain"
     },
     {
-      "name": "Freelance (webBeta)",
+      "name": "webBeta",
       "position": "Desarrollador Full Stack",
       "startDate": "2012-10-31",
       "endDate": "2021-08-31",
@@ -59,7 +60,7 @@
       "url": "https://www.linkedin.com/company/gls/"
     },
     {
-      "name": "Imaweb (antes Serinfer S.L.)",
+      "name": "Serinfer S.L. (ahora Nextlane)",
       "position": "Tech Lead Web",
       "startDate": "2016-10-31",
       "endDate": "2020-08-31",
@@ -67,7 +68,7 @@
         "Crear desde cero el primer proyecto con arquitectura horizontal de la empresa."
       ],
       "summary": "Responsable de la reestructuración y puesta a punto para venta de un proyecto SaaS, escrito en Java/Scala (Play! Framework).\n\nResponsable de la arquitectura y ciclo de un proyecto SaaS, escrito en .NET Core 3.2/.NET 5 en el entorno backend y Angular con arquitectura de efectos usando NgDux en el entorno frontend.\n\nTodos los proyectos relacionados con el sector automovilístico.",
-      "url": "https://www.imaweb.com/",
+      "url": "https://www.nextlane.com/",
       "location": "Vigo, Galicia, Spain"
     },
     {
@@ -83,7 +84,7 @@
       "location": "Nigrán, Galicia, Spain"
     },
     {
-      "name": "Imaweb (antes Serinfer S.L.)",
+      "name": "Serinfer S.L. (ahora Nextlane)",
       "position": "Analista programador",
       "startDate": "2008-09-30",
       "endDate": "2009-06-30",
@@ -91,7 +92,7 @@
         "Creé desde cero una plataforma de elearning."
       ],
       "summary": "Responsable del mantenimiento del sistema de gestión interna y de abordar proyectos bajo demanda, todos relacionados con el sector automovilístico.",
-      "url": "https://www.imaweb.com/",
+      "url": "https://www.nextlane.com/",
       "location": "Vigo, Galicia, Spain"
     },
     {
