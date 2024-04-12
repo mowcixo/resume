@@ -18,7 +18,7 @@ jobs:
       - name: Generate resume HTML - EN
         run: node node_modules/resume-cli/build/main.js export -r ./resume-en.json --theme=stackoverflow ./resume-en.html
       - name: Generate resume PDF - EN
-        uses: fifsky/html-to-pdf-action@master
+        uses: LukaszLapaj/html-to-pdf-action@master
         with:
           htmlFile: ./resume-en.html
           outputFile: ./resume-en.pdf
@@ -26,7 +26,7 @@ jobs:
       - name: Generate resume HTML - ES
         run: node node_modules/resume-cli/build/main.js export -r ./resume-es.json --theme=stackoverflow ./resume-es.html
       - name: Generate resume PDF - ES
-        uses: fifsky/html-to-pdf-action@master
+        uses: LukaszLapaj/html-to-pdf-action@master
         with:
           htmlFile: ./resume-es.html
           outputFile: ./resume-es.pdf
