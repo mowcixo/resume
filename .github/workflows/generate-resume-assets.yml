@@ -23,24 +23,26 @@ jobs:
         name: Generate resume HTML - EN
         run: |
           mkdir ./en &&
-          node node_modules/resume-cli/build/main.js export -r ./resume-en.json --theme=stackoverflow ./en/index.html
+          node node_modules/resume-cli/build/main.js export -r ./resume-en.json --theme=stackoverflow ./resume-en.html
       - 
         name: Generate resume PDF - EN
-        uses: ferdinandkeller/html-to-pdf-action@v1
-        with:
-          source-path: ./en
-          output: ./resume-en.pdf
+        run: |
+          curl \
+            --request POST https://demo.gotenberg.dev/forms/chromium/convert/url \
+            --form files=@${{ github.workspace }}/resume-en.html \
+            -o ./resume-en.pdf
       - 
         name: Generate resume HTML - ES
         run: |
-          mkdir ./en &&
-          node node_modules/resume-cli/build/main.js export -r ./resume-es.json --theme=stackoverflow ./es/index.html
+          mkdir ./es &&
+          node node_modules/resume-cli/build/main.js export -r ./resume-es.json --theme=stackoverflow ./resume-es.html
       - 
         name: Generate resume PDF - ES
-        uses: ferdinandkeller/html-to-pdf-action@v1
-        with:
-          source-path: ./es
-          output: ./resume-es.pdf
+        run: |
+          curl \
+            --request POST https://demo.gotenberg.dev/forms/chromium/convert/url \
+            --form files=@${{ github.workspace }}/resume-es.html \
+            -o ./resume-es.pdf
       - 
         name: Get current date
         id: date
@@ -73,7 +75,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           upload_url: ${{ steps.create_release.outputs.upload_url }} 
-          asset_path: ./en/index.html
+          asset_path: ./resume-en.html
           asset_name: resume-en.html
           asset_content_type: text/html
       - 
@@ -93,7 +95,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           upload_url: ${{ steps.create_release.outputs.upload_url }} 
-          asset_path: ./es/index.html
+          asset_path: ./resume-es.html
           asset_name: resume-es.html
           asset_content_type: text/html
       - 
