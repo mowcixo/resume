@@ -18,17 +18,21 @@ jobs:
       - name: Generate resume HTML - EN
         run: node node_modules/resume-cli/build/main.js export -r ./resume-en.json --theme=stackoverflow ./resume-en.html
       - name: Generate resume PDF - EN
-        uses: markwilson/html2pdf@v1.0
+        uses: ntdesmond/html2pdf-action@v1
         with:
-          htmlPath: ./resume-en.html
-          pdfName: ./resume-en.pdf
+          path: ./resume-en.html
+          output: ./resume-en.pdf
+          options: |
+            {"format": "A4"}
       - name: Generate resume HTML - ES
         run: node node_modules/resume-cli/build/main.js export -r ./resume-es.json --theme=stackoverflow ./resume-es.html
       - name: Generate resume PDF - ES
-        uses: markwilson/html2pdf@v1.0
+        uses: ntdesmond/html2pdf-action@v1
         with:
-          htmlPath: ./resume-es.html
-          pdfName: ./resume-es.pdf
+          path: ./resume-es.html
+          output: ./resume-es.pdf
+          options: |
+            {"format": "A4"}
       - name: Get current date
         id: date
         run: echo "::set-output name=date::$(date +'%Y-%m-%d-%I-%M-%S')"
