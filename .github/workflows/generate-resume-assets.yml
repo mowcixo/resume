@@ -16,12 +16,14 @@ jobs:
       - name: Copy theme to node modules
         run: cp -R jsonresume-theme-stackoverflow/ node_modules/
       - name: Generate resume HTML - EN
-        run: node node_modules/resume-cli/build/main.js export -r ./resume-en.json --theme=stackoverflow ./resume-en.html
+        run: |
+          node node_modules/resume-cli/build/main.js export -r ./resume-en.json --theme=stackoverflow ./resume-en.html
+          more file://${{ github.workspace }}/resume-en.html
       - name: Generate resume PDF - EN
         uses: ntdesmond/html2pdf-action@v1
         with:
-          path: file://${GITHUB_WORKSPACE}/resume-en.html
-          output: file://${GITHUB_WORKSPACE}/resume-en.pdf
+          path: file://${{ github.workspace }}/resume-en.html
+          output: file://${{ github.workspace }}/resume-en.pdf
           options: |
             {"format": "A4"}
       - name: Generate resume HTML - ES
@@ -29,8 +31,8 @@ jobs:
       - name: Generate resume PDF - ES
         uses: ntdesmond/html2pdf-action@v1
         with:
-          path: file://${GITHUB_WORKSPACE}/resume-es.html
-          output: file://${GITHUB_WORKSPACE}/resume-es.pdf
+          path: file://${{ github.workspace }}/resume-es.html
+          output: file://${{ github.workspace }}/resume-es.pdf
           options: |
             {"format": "A4"}
       - name: Get current date
