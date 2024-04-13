@@ -21,32 +21,26 @@ jobs:
         run: cp -R jsonresume-theme-stackoverflow/ node_modules/
       - 
         name: Generate resume HTML - EN
-        run: node node_modules/resume-cli/build/main.js export -r ./resume-en.json --theme=stackoverflow ./resume-en.html
-      - 
-        name: Generate resume HTML - ES
-        run: node node_modules/resume-cli/build/main.js export -r ./resume-es.json --theme=stackoverflow ./resume-es.html && ls -la
-      -
-        name: Serve HTML resumes
-        uses: Eun/http-server-action@v1
-        with:
-          directory: ${{ github.workspace }}
-          port: 8080
+        run: |
+          mkdir ./en &&
+          node node_modules/resume-cli/build/main.js export -r ./resume-en.json --theme=stackoverflow ./en/index.html
       - 
         name: Generate resume PDF - EN
-        uses: ntdesmond/html2pdf-action@v1
+        uses: ferdinandkeller/html-to-pdf-action@v1
         with:
-          path: http://localhost:8080/resume-en.html
+          source-path: ./en
           output: ./resume-en.pdf
-          options: |
-            {"format": "A4"}
+      - 
+        name: Generate resume HTML - ES
+        run: |
+          mkdir ./en &&
+          node node_modules/resume-cli/build/main.js export -r ./resume-es.json --theme=stackoverflow ./es/index.html
       - 
         name: Generate resume PDF - ES
-        uses: ntdesmond/html2pdf-action@v1
+        uses: ferdinandkeller/html-to-pdf-action@v1
         with:
-          path: http://localhost:8080/resume-es.html
+          source-path: ./es
           output: ./resume-es.pdf
-          options: |
-            {"format": "A4"}
       - 
         name: Get current date
         id: date
@@ -79,7 +73,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           upload_url: ${{ steps.create_release.outputs.upload_url }} 
-          asset_path: ./resume-en.html
+          asset_path: ./en/index.html
           asset_name: resume-en.html
           asset_content_type: text/html
       - 
@@ -99,7 +93,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           upload_url: ${{ steps.create_release.outputs.upload_url }} 
-          asset_path: ./resume-es.html
+          asset_path: ./es/index.html
           asset_name: resume-es.html
           asset_content_type: text/html
       - 
