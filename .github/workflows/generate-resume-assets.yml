@@ -5,40 +5,54 @@ jobs:
     name: Generate resume assets
     runs-on: ubuntu-latest
     steps:
-      - name: Code checkout
+      - 
+        name: Code checkout
         uses: actions/checkout@v3
-      - uses: actions/setup-node@v3
+      - 
+        uses: actions/setup-node@v3
         with:
           node-version: 16
           cache: 'npm'
-      - name: Install json resume
+      - 
+        name: Install json resume
         run: npm install
-      - name: Copy theme to node modules
+      - 
+        name: Copy theme to node modules
         run: cp -R jsonresume-theme-stackoverflow/ node_modules/
-      - name: Generate resume HTML - EN
-        run: |
-          node node_modules/resume-cli/build/main.js export -r ./resume-en.json --theme=stackoverflow ./resume-en.html
-          more file://${{ github.workspace }}/resume-en.html
-      - name: Generate resume PDF - EN
+      - 
+        name: Generate resume HTML - EN
+        run: node node_modules/resume-cli/build/main.js export -r ./resume-en.json --theme=stackoverflow ./resume-en.html
+      - 
+        name: Generate resume HTML - ES
+        run: node node_modules/resume-cli/build/main.js export -r ./resume-es.json --theme=stackoverflow ./resume-es.html && ls -la
+      -
+        name: Serve HTML resumes
+        uses: Eun/http-server-action@v1
+        with:
+          directory: ${{ github.workspace }}
+          port: 8080
+      - 
+        name: Generate resume PDF - EN
         uses: ntdesmond/html2pdf-action@v1
         with:
-          path: file://${{ github.workspace }}/resume-en.html
-          output: file://${{ github.workspace }}/resume-en.pdf
+          path: http://localhost:8080/resume-en.html
+          output: ./resume-en.pdf
           options: |
             {"format": "A4"}
-      - name: Generate resume HTML - ES
-        run: node node_modules/resume-cli/build/main.js export -r ./resume-es.json --theme=stackoverflow ./resume-es.html
-      - name: Generate resume PDF - ES
+      - 
+        name: Generate resume PDF - ES
         uses: ntdesmond/html2pdf-action@v1
         with:
-          path: file://${{ github.workspace }}/resume-es.html
-          output: file://${{ github.workspace }}/resume-es.pdf
+          path: http://localhost:8080/resume-es.html
+          output: ./resume-es.pdf
           options: |
             {"format": "A4"}
-      - name: Get current date
+      - 
+        name: Get current date
         id: date
         run: echo "::set-output name=date::$(date +'%Y-%m-%d-%I-%M-%S')"
-      - name: Create release
+      - 
+        name: Create release
         id: create_release
         uses: actions/create-release@v1
         env:
@@ -48,7 +62,8 @@ jobs:
           release_name: Release ${{ steps.date.outputs.date }}
           draft: false
           prerelease: false
-      - name: Upload resume asset PDF - EN
+      - 
+        name: Upload resume asset PDF - EN
         uses: actions/upload-release-asset@v1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -57,7 +72,8 @@ jobs:
           asset_path: ./resume-en.pdf
           asset_name: resume-en.pdf
           asset_content_type: application/pdf
-      - name: Upload resume asset HTML - EN
+      - 
+        name: Upload resume asset HTML - EN
         uses: actions/upload-release-asset@v1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -66,7 +82,8 @@ jobs:
           asset_path: ./resume-en.html
           asset_name: resume-en.html
           asset_content_type: text/html
-      - name: Upload resume asset PDF - ES
+      - 
+        name: Upload resume asset PDF - ES
         uses: actions/upload-release-asset@v1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -75,7 +92,8 @@ jobs:
           asset_path: ./resume-es.pdf
           asset_name: resume-es.pdf
           asset_content_type: application/pdf
-      - name: Upload resume asset HTML - ES
+      - 
+        name: Upload resume asset HTML - ES
         uses: actions/upload-release-asset@v1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -84,9 +102,11 @@ jobs:
           asset_path: ./resume-es.html
           asset_name: resume-es.html
           asset_content_type: text/html
-      - name: Preparate sites assets
+      - 
+        name: Preparate sites assets
         run: mkdir build && mkdir build/assets && cp *.html build/ && cp *.pdf build/assets/
-      - name: Deploy 🚀
+      - 
+        name: Deploy 🚀
         uses: JamesIves/github-pages-deploy-action@v4
         with:
           folder: build
