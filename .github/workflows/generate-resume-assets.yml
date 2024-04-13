@@ -20,8 +20,8 @@ jobs:
       - name: Generate resume PDF - EN
         uses: ntdesmond/html2pdf-action@v1
         with:
-          path: ./resume-en.html
-          output: ./resume-en.pdf
+          path: file://${GITHUB_WORKSPACE}/resume-en.html
+          output: file://${GITHUB_WORKSPACE}/resume-en.pdf
           options: |
             {"format": "A4"}
       - name: Generate resume HTML - ES
@@ -29,8 +29,8 @@ jobs:
       - name: Generate resume PDF - ES
         uses: ntdesmond/html2pdf-action@v1
         with:
-          path: ./resume-es.html
-          output: ./resume-es.pdf
+          path: file://${GITHUB_WORKSPACE}/resume-es.html
+          output: file://${GITHUB_WORKSPACE}/resume-es.pdf
           options: |
             {"format": "A4"}
       - name: Get current date
