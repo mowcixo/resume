@@ -28,8 +28,9 @@ jobs:
         name: Generate resume PDF - EN
         run: |
           curl \
-            --request POST https://demo.gotenberg.dev/forms/chromium/convert/url \
-            --form files=@${{ github.workspace }}/resume-en.html \
+            -u 'api:${{ secrets.PDFSHIFT_API_KEY }}' \
+            --request POST https://api.pdfshift.io/v3/convert/pdf \
+            --form source=@${{ github.workspace }}/resume-en.html \
             -o ./resume-en.pdf
       - 
         name: Generate resume HTML - ES
@@ -40,8 +41,9 @@ jobs:
         name: Generate resume PDF - ES
         run: |
           curl \
-            --request POST https://demo.gotenberg.dev/forms/chromium/convert/url \
-            --form files=@${{ github.workspace }}/resume-es.html \
+            -u 'api:${{ secrets.PDFSHIFT_API_KEY }}' \
+            --request POST https://api.pdfshift.io/v3/convert/pdf \
+            --form source=@${{ github.workspace }}/resume-es.html \
             -o ./resume-es.pdf
       - 
         name: Get current date
