@@ -24,26 +24,41 @@ jobs:
         run: |
           mkdir ./en &&
           node node_modules/resume-cli/build/main.js export -r ./resume-en.json --theme=stackoverflow ./resume-en.html
+      -
+        name: Read resume EN html file contents
+        id: read_file_en
+        uses: andstor/file-reader-action@v1
+        with:
+          path: ./resume-en.html
       - 
         name: Generate resume PDF - EN
         run: |
+          echo ${{ toJson(steps.read_file_en.outputs.contents) }} &&
+          echo ${{ secrets.PDFSHIFT_API_KEY }} &&
           curl \
             -u 'api:${{ secrets.PDFSHIFT_API_KEY }}' \
             --request POST https://api.pdfshift.io/v3/convert/pdf \
-            --form source=@${{ github.workspace }}/resume-en.html \
+            --data-raw '{"source": ${{ toJson(steps.read_file_en.outputs.contents) }}}' \
             -o ./resume-en.pdf
       - 
         name: Generate resume HTML - ES
         run: |
           mkdir ./es &&
           node node_modules/resume-cli/build/main.js export -r ./resume-es.json --theme=stackoverflow ./resume-es.html
+      -
+        name: Read resume ES html file contents
+        id: read_file_es
+        uses: andstor/file-reader-action@v1
+        with:
+          path: ./resume-es.html
       - 
         name: Generate resume PDF - ES
         run: |
+          echo ${{ toJson(steps.read_file_es.outputs.contents) }} &&
           curl \
             -u 'api:${{ secrets.PDFSHIFT_API_KEY }}' \
             --request POST https://api.pdfshift.io/v3/convert/pdf \
-            --form source=@${{ github.workspace }}/resume-es.html \
+            --data-raw '{"source": ${{ toJson(steps.read_file_es.outputs.contents) }}}' \
             -o ./resume-es.pdf
       - 
         name: Get current date
