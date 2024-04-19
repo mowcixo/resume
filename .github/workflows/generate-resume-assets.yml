@@ -25,20 +25,19 @@ jobs:
           mkdir ./en &&
           node node_modules/resume-cli/build/main.js export -r ./resume-en.json --theme=stackoverflow ./resume-en.html
       -
-        name: Read resume EN html file contents
+        name: Modify EN html file contents
         id: read_file_en
-        uses: andstor/file-reader-action@v1
-        with:
-          path: ./resume-en.html
+        run: |
+          echo -n '{"source": "' >> ./pdfshift-en.json &&
+          echo -n $(tr '\r\n' ' ' < ./resume-en.html | tr '\r' ' ' | tr '\n' ' ' | tr '\t' ' ' | tr '\\' '\\\\' | tr '\"' '\\\\"') >> ./pdfshift-en.json
+          echo -n '"}' >> ./pdfshift-en.json
       - 
         name: Generate resume PDF - EN
         run: |
-          echo ${{ toJson(steps.read_file_en.outputs.contents) }} &&
-          echo ${{ secrets.PDFSHIFT_API_KEY }} &&
           curl \
             -u 'api:${{ secrets.PDFSHIFT_API_KEY }}' \
             --request POST https://api.pdfshift.io/v3/convert/pdf \
-            --data-raw '{"source": ${{ toJson(steps.read_file_en.outputs.contents) }}}' \
+            --data-binary '@./pdfshift-en.json' \
             -o ./resume-en.pdf
       - 
         name: Generate resume HTML - ES
@@ -46,19 +45,19 @@ jobs:
           mkdir ./es &&
           node node_modules/resume-cli/build/main.js export -r ./resume-es.json --theme=stackoverflow ./resume-es.html
       -
-        name: Read resume ES html file contents
+        name: Modify ES html file contents
         id: read_file_es
-        uses: andstor/file-reader-action@v1
-        with:
-          path: ./resume-es.html
+        run: |
+          echo -n '{"source": "' >> ./pdfshift-es.json &&
+          echo -n $(tr '\r\n' ' ' < ./resume-es.html | tr '\r' ' ' | tr '\n' ' ' | tr '\t' ' ' | tr '\\' '\\\\' | tr '\"' '\\\\"') >> ./pdfshift-es.json
+          echo -n '"}' >> ./pdfshift-es.json
       - 
         name: Generate resume PDF - ES
         run: |
-          echo ${{ toJson(steps.read_file_es.outputs.contents) }} &&
           curl \
             -u 'api:${{ secrets.PDFSHIFT_API_KEY }}' \
             --request POST https://api.pdfshift.io/v3/convert/pdf \
-            --data-raw '{"source": ${{ toJson(steps.read_file_es.outputs.contents) }}}' \
+            --data-binary '@./pdfshift-es.json' \
             -o ./resume-es.pdf
       - 
         name: Get current date
@@ -95,6 +94,16 @@ jobs:
           asset_path: ./resume-en.html
           asset_name: resume-en.html
           asset_content_type: text/html
+      -
+        name: Upload resume asset JSON - EN
+        uses: actions/upload-release-asset@v1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          upload_url: ${{ steps.create_release.outputs.upload_url }} 
+          asset_path: ./pdfshift-en.json
+          asset_name: pdfshift-en.json
+          asset_content_type: text/json
       - 
         name: Upload resume asset PDF - ES
         uses: actions/upload-release-asset@v1
@@ -115,6 +124,16 @@ jobs:
           asset_path: ./resume-es.html
           asset_name: resume-es.html
           asset_content_type: text/html
+      - 
+        name: Upload resume asset JSON - ES
+        uses: actions/upload-release-asset@v1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          upload_url: ${{ steps.create_release.outputs.upload_url }} 
+          asset_path: ./pdfshift-es.json
+          asset_name: pdfshift-es.json
+          asset_content_type: text/json
       - 
         name: Preparate sites assets
         run: mkdir build && mkdir build/assets && cp *.html build/ && cp *.pdf build/assets/
