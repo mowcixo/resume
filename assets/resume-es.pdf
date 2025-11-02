@@ -1,1 +1,1 @@
-{"success":false,"error":"Failed when parsing body as json","code":400}
+{"success":false,"error":"The provided API Key was not found.","code":401}
