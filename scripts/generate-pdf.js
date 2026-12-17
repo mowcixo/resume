@@ -22,7 +22,7 @@ const jobs = [
       path: pdfPath,
       format: 'A4',
       printBackground: true,
-      margin: { top: '0.5in', bottom: '0.5in', left: '0.4in', right: '0.4in' },
+      preferCSSPageSize: true,
     });
     console.log(`Generated ${job.pdf}`);
   }
