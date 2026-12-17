@@ -27,6 +27,18 @@
   },
   "work": [
     {
+      "name": "Avanade",
+      "position": "Technical Lead",
+      "startDate": "2023-01-01",
+      "highlights": [
+        "Lead a team of 5 engineers across multiple client projects",
+        "Partner hand-in-hand with the client's architect on design and delivery"
+      ],
+      "summary": "Acting as Technical Lead across multiple client projects: leading a team of 5 engineers and collaborating closely with the client's architect to design, plan and deliver solutions.",
+      "url": "https://www.avanade.com/",
+      "location": "Spain"
+    },
+    {
       "name": "Marosa",
       "position": "CTO",
       "startDate": "2021-02-01",
