@@ -20,13 +20,14 @@
           {{/if}}
           {{#if studyType}}
           <div class="studyType">
-            {{studyType}}
+            {{studyType}}{{#if area}} ({{area}}){{/if}}
           </div>
-          {{/if}}
+          {{else}}
           {{#if area}}
           <div class="area">
             {{area}}
           </div>
+          {{/if}}
           {{/if}}
         </div>
         <div class="date">
