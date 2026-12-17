@@ -279,10 +279,13 @@ em { color: var(--color-muted); font-style: normal; }
   a { color: #000; text-decoration: none; }
   /* Avoid splitting blocks across pages */
   .work-item, .education-item, .project-item, .publication-item, .volunteer-item,
-  .reference .item, #skills .item, #languages .item, #interests .item {
+  .reference .item, #skills .item, #languages .display, #languages .item, #interests .item {
     break-inside: avoid;
     page-break-inside: avoid;
+    display: block;
   }
+  #languages { display: block; break-inside: avoid; page-break-inside: avoid; }
+  #interests { break-inside: avoid; page-break-inside: avoid; }
   .section > header, .section-title {
     break-after: avoid;
     page-break-after: avoid;
