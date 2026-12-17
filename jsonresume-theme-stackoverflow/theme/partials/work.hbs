@@ -28,7 +28,11 @@
         {{#if position}}
         <div class="position">{{position}}</div>
         {{/if}}
+        {{#if url}}
+        <a class="company {{@root.resume.meta.language}}" target="_blank" href="{{url}}">{{name}}</a>
+        {{else}}
         <div class="company {{@root.resume.meta.language}}">{{name}}</div>
+        {{/if}}
       </header>
       {{/if}}
 
@@ -36,10 +40,10 @@
       <span class="fas fa-map-marker-alt"></span>
       <span class="location">{{location}}</span>
       {{/if}}
-      {{#if website}}
+      {{#if url}}
       <span class="website">
         <span class="fas fa-external-link-alt"></span>
-        <a target="_blank" href="{{website}}">{{website}}</a>
+        <a target="_blank" href="{{url}}">{{url}}</a>
       </span> {{/if}} {{#if keywords.length}}
       <ul class="keywords {{@root.resume.meta.language}}">
         {{#each keywords}}

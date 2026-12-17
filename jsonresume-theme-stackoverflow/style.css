@@ -175,14 +175,9 @@ em { color: var(--color-muted); font-style: normal; }
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
+  justify-content: flex-start;
   gap: 0.25rem 1rem;
   margin-bottom: 0.25rem;
-}
-
-.work-item header .date, .education-item header .date, .project-item header .date,
-.publication-item header .date, .volunteer-item header .date {
-  margin-left: auto;
-  text-align: right;
 }
 
 .position, .title, .name { font-weight: 600; color: var(--color-text); }
