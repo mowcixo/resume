@@ -175,6 +175,18 @@ em { color: var(--color-muted); font-style: normal; }
   border-radius: 4px;
 }
 
+.education-item .header-left {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem 1rem;
+}
+
+.courses {
+  padding-left: 1.25rem;
+  padding-top: 0.5rem;
+}
+
 .work-item:hover, .education-item:hover { border-left-color: var(--color-primary); }
 
 .work-item header, .education-item header, .project-item header, .publication-item header, .volunteer-item header {
@@ -206,8 +218,7 @@ em { color: var(--color-muted); font-style: normal; }
 }
 
 .company::before, .institution::before, .organization::before, .awarder::before {
-  content: "· ";
-  color: var(--color-border);
+  content: none;
 }
 
 .date {
