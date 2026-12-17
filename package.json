@@ -2,6 +2,14 @@
   "name": "resume",
   "version": "1.0.0",
   "description": "Personal resume project built using [JSON Resume](https://jsonresume.org/).",
+  "scripts": {
+    "validate": "resume validate -r resume-en.json && resume validate -r resume-es.json",
+    "build:en": "resume export resume-en.html -r resume-en.json -t ./jsonresume-theme-stackoverflow",
+    "build:es": "resume export resume-es.html -r resume-es.json -t ./jsonresume-theme-stackoverflow",
+    "build": "npm run build:en && npm run build:es",
+    "serve:en": "resume serve -r resume-en.json -t ./jsonresume-theme-stackoverflow",
+    "serve:es": "resume serve -r resume-es.json -t ./jsonresume-theme-stackoverflow"
+  },
   "dependencies": {
     "resume-cli": "^3.0.8",
     "handlebars": "^4.7.7",

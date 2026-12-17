@@ -1,144 +1,100 @@
 name: Generate resume assets
-on: push
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'resume-en.json'
+      - 'resume-es.json'
+      - 'jsonresume-theme-stackoverflow/**'
+      - '.github/workflows/generate-resume-assets.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
-  docker:
+  build:
     name: Generate resume assets
     runs-on: ubuntu-latest
     steps:
-      - 
-        name: Code checkout
-        uses: actions/checkout@v3
-      - 
-        uses: actions/setup-node@v3
+      - name: Code checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
-          node-version: 16
+          node-version: 20
           cache: 'npm'
-      - 
-        name: Install json resume
-        run: npm install
-      - 
-        name: Copy theme to node modules
-        run: cp -R jsonresume-theme-stackoverflow/ node_modules/
-      - 
-        name: Generate resume HTML - EN
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Validate resumes
+        run: npm run validate
+
+      - name: Generate resume HTML - EN
+        run: npm run build:en
+
+      - name: Generate resume HTML - ES
+        run: npm run build:es
+
+      - name: Prepare PDF payload - EN
+        run: node scripts/make-pdfshift.js resume-en.html pdfshift-en.json
+
+      - name: Prepare PDF payload - ES
+        run: node scripts/make-pdfshift.js resume-es.html pdfshift-es.json
+
+      - name: Generate resume PDF - EN
+        if: ${{ secrets.PDFSHIFT_API_KEY != '' }}
         run: |
-          mkdir ./en &&
-          node node_modules/resume-cli/build/main.js export -r ./resume-en.json --theme=stackoverflow ./resume-en.html
-      -
-        name: Modify EN html file contents
-        id: read_file_en
-        run: |
-          echo -n '{"source": "' >> ./pdfshift-en.json &&
-          echo -n $(tr '\r\n' ' ' < ./resume-en.html | tr '\r' ' ' | tr '\n' ' ' | tr '\t' ' ' | tr '\\' '\\\\' | tr '\"' '\\\\"') >> ./pdfshift-en.json
-          echo -n '"}' >> ./pdfshift-en.json
-      - 
-        name: Generate resume PDF - EN
-        run: |
-          curl \
-            -u 'api:${{ secrets.PDFSHIFT_API_KEY }}' \
+          curl -sS -u "api:${{ secrets.PDFSHIFT_API_KEY }}" \
             --request POST https://api.pdfshift.io/v3/convert/pdf \
+            --header "Content-Type: application/json" \
             --data-binary '@./pdfshift-en.json' \
             -o ./resume-en.pdf
-      - 
-        name: Generate resume HTML - ES
+
+      - name: Generate resume PDF - ES
+        if: ${{ secrets.PDFSHIFT_API_KEY != '' }}
         run: |
-          mkdir ./es &&
-          node node_modules/resume-cli/build/main.js export -r ./resume-es.json --theme=stackoverflow ./resume-es.html
-      -
-        name: Modify ES html file contents
-        id: read_file_es
-        run: |
-          echo -n '{"source": "' >> ./pdfshift-es.json &&
-          echo -n $(tr '\r\n' ' ' < ./resume-es.html | tr '\r' ' ' | tr '\n' ' ' | tr '\t' ' ' | tr '\\' '\\\\' | tr '\"' '\\\\"') >> ./pdfshift-es.json
-          echo -n '"}' >> ./pdfshift-es.json
-      - 
-        name: Generate resume PDF - ES
-        run: |
-          curl \
-            -u 'api:${{ secrets.PDFSHIFT_API_KEY }}' \
+          curl -sS -u "api:${{ secrets.PDFSHIFT_API_KEY }}" \
             --request POST https://api.pdfshift.io/v3/convert/pdf \
+            --header "Content-Type: application/json" \
             --data-binary '@./pdfshift-es.json' \
             -o ./resume-es.pdf
-      - 
-        name: Get current date
+
+      - name: Get current date
         id: date
-        run: echo "::set-output name=date::$(date +'%Y-%m-%d-%I-%M-%S')"
-      - 
-        name: Create release
-        id: create_release
-        uses: actions/create-release@v1
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: echo "date=$(date +'%Y-%m-%d-%H-%M-%S')" >> "$GITHUB_OUTPUT"
+
+      - name: Create release
+        uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ steps.date.outputs.date }}
-          release_name: Release ${{ steps.date.outputs.date }}
-          draft: false
-          prerelease: false
-      - 
-        name: Upload resume asset PDF - EN
-        uses: actions/upload-release-asset@v1
+          name: Release ${{ steps.date.outputs.date }}
+          files: |
+            resume-en.html
+            resume-es.html
+            resume-en.pdf
+            resume-es.pdf
+            pdfshift-en.json
+            pdfshift-es.json
+          fail_on_unmatched_files: false
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          upload_url: ${{ steps.create_release.outputs.upload_url }} 
-          asset_path: ./resume-en.pdf
-          asset_name: resume-en.pdf
-          asset_content_type: application/pdf
-      - 
-        name: Upload resume asset HTML - EN
-        uses: actions/upload-release-asset@v1
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          upload_url: ${{ steps.create_release.outputs.upload_url }} 
-          asset_path: ./resume-en.html
-          asset_name: resume-en.html
-          asset_content_type: text/html
-      -
-        name: Upload resume asset JSON - EN
-        uses: actions/upload-release-asset@v1
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          upload_url: ${{ steps.create_release.outputs.upload_url }} 
-          asset_path: ./pdfshift-en.json
-          asset_name: pdfshift-en.json
-          asset_content_type: text/json
-      - 
-        name: Upload resume asset PDF - ES
-        uses: actions/upload-release-asset@v1
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          upload_url: ${{ steps.create_release.outputs.upload_url }} 
-          asset_path: ./resume-es.pdf
-          asset_name: resume-es.pdf
-          asset_content_type: application/pdf
-      - 
-        name: Upload resume asset HTML - ES
-        uses: actions/upload-release-asset@v1
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          upload_url: ${{ steps.create_release.outputs.upload_url }} 
-          asset_path: ./resume-es.html
-          asset_name: resume-es.html
-          asset_content_type: text/html
-      - 
-        name: Upload resume asset JSON - ES
-        uses: actions/upload-release-asset@v1
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          upload_url: ${{ steps.create_release.outputs.upload_url }} 
-          asset_path: ./pdfshift-es.json
-          asset_name: pdfshift-es.json
-          asset_content_type: text/json
-      - 
-        name: Preparate sites assets
-        run: mkdir build && mkdir build/assets && cp *.html build/ && cp *.pdf build/assets/
-      - 
-        name: Deploy 🚀
+
+      - name: Prepare site assets
+        run: |
+          mkdir -p build/assets
+          cp resume-en.html resume-es.html build/
+          cp resume-en.pdf resume-es.pdf build/assets/ 2>/dev/null || true
+
+      - name: Deploy to GitHub Pages
         uses: JamesIves/github-pages-deploy-action@v4
         with:
           folder: build
