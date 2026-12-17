@@ -341,18 +341,22 @@
       ]
     },
     {
-      "name": "SCRUM Master",
+      "name": "Liderazgo de Equipos y Entrega",
       "level": "Advanced",
       "levelDisplay": "Nivel avanzado",
       "keywords": [
-        "SCRUM",
+        "Liderazgo de equipos",
+        "Gestión de proyectos",
+        "Entrega ágil",
+        "Scrum",
         "Kanban",
-        "Agile Coaching",
+        "Mentoría",
+        "Gestión de stakeholders",
+        "Planificación de roadmap",
+        "OKRs",
         "Jira",
         "Confluence",
-        "Azure DevOps",
-        "SAFe",
-        "OKRs"
+        "Azure DevOps"
       ]
     }
   ],

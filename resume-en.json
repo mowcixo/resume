@@ -341,18 +341,22 @@
       ]
     },
     {
-      "name": "SCRUM Master",
+      "name": "Team Leadership & Delivery",
       "level": "Advanced",
       "levelDisplay": "Advanced",
       "keywords": [
-        "SCRUM",
+        "Team Leadership",
+        "Project Management",
+        "Agile Delivery",
+        "Scrum",
         "Kanban",
-        "Agile Coaching",
+        "Mentoring",
+        "Stakeholder Management",
+        "Roadmap Planning",
+        "OKRs",
         "Jira",
         "Confluence",
-        "Azure DevOps",
-        "SAFe",
-        "OKRs"
+        "Azure DevOps"
       ]
     }
   ],
