@@ -173,8 +173,15 @@
       "levelDisplay": "Nivel avanzado",
       "keywords": [
         "Docker",
-        "Open Shift",
-        "Kubernetes"
+        "Kubernetes",
+        "Helm",
+        "Terraform",
+        "ArgoCD",
+        "OpenShift",
+        "Prometheus",
+        "Grafana",
+        "CI/CD",
+        "Infrastructure as Code"
       ]
     },
     {
@@ -183,11 +190,18 @@
       "levelDisplay": "Nivel avanzado",
       "keywords": [
         "SQS",
+        "SNS",
         "S3",
         "EC2",
+        "Lambda",
+        "API Gateway",
         "MSK",
         "EKS",
-        "ECS"
+        "ECS",
+        "EventBridge",
+        "CloudFormation",
+        "IAM",
+        "Step Functions"
       ]
     },
     {
@@ -195,11 +209,17 @@
       "level": "Intermediate",
       "levelDisplay": "Nivel intermedio",
       "keywords": [
+        "TypeScript",
         "Node.js",
-        "Express",
         "NestJS",
+        "Express",
+        "Fastify",
         "Next.js",
-        "TypeORM"
+        "tRPC",
+        "GraphQL",
+        "Prisma",
+        "TypeORM",
+        "Redis"
       ]
     },
     {
@@ -207,11 +227,17 @@
       "level": "Master",
       "levelDisplay": "Experto",
       "keywords": [
-        "Angular",
-        "NgDux",
+        "TypeScript",
         "React",
+        "Next.js",
+        "Angular",
+        "Vue.js",
         "Redux",
-        "Vue.js"
+        "Zustand",
+        "React Query",
+        "Tailwind CSS",
+        "Vite",
+        "Jest"
       ]
     },
     {
@@ -221,11 +247,14 @@
       "keywords": [
         "AMQP",
         "CQRS",
-        "Rabbit MQ",
+        "Event Sourcing",
+        "RabbitMQ",
         "Apache Kafka",
         "AWS SQS",
-        "Azure Storage Queues",
-        "Azure Service Bus"
+        "Azure Service Bus",
+        "Redis Streams",
+        "gRPC",
+        "NATS"
       ]
     },
     {
@@ -236,9 +265,15 @@
         "Java",
         "Kotlin",
         "Spring Boot",
-        "Play! Framework",
+        "Spring Cloud",
+        "Hibernate",
+        "JPA",
         "MapStruct",
-        "Hibernate"
+        "Gradle",
+        "JUnit",
+        "Microservices",
+        "REST",
+        "GraphQL"
       ]
     },
     {
@@ -247,12 +282,16 @@
       "levelDisplay": "Experto",
       "keywords": [
         "C#",
-        "NHibernate",
+        ".NET 8",
+        "ASP.NET Core",
         "Entity Framework",
-        "WCF",
-        "WebApi",
+        "NHibernate",
+        "MediatR",
         "AutoMapper",
-        "FluentValidator"
+        "FluentValidation",
+        "Minimal APIs",
+        "gRPC",
+        "CQRS"
       ]
     },
     {
@@ -262,7 +301,12 @@
       "keywords": [
         "Google Cloud",
         "Microsoft Azure",
-        "Firebase"
+        "Firebase",
+        "Terraform",
+        "Azure Functions",
+        "Cloud Run",
+        "Serverless",
+        "BigQuery"
       ]
     },
     {
@@ -272,9 +316,14 @@
       "keywords": [
         "Android",
         "Kotlin",
+        "Jetpack Compose",
         "iOS",
         "Swift",
-        "ObjectiveC"
+        "SwiftUI",
+        "Objective-C",
+        "React Native",
+        "Flutter",
+        "KMP"
       ]
     },
     {
@@ -282,10 +331,13 @@
       "level": "Master",
       "levelDisplay": "Experto",
       "keywords": [
+        "PHP 8",
         "Symfony",
-        "Doctrine ORM",
         "Laravel",
-        "Composer"
+        "Doctrine ORM",
+        "API Platform",
+        "Composer",
+        "PHPUnit"
       ]
     },
     {
@@ -295,10 +347,12 @@
       "keywords": [
         "SCRUM",
         "Kanban",
+        "Agile Coaching",
         "Jira",
         "Confluence",
-        "Kanbanize",
-        "Azure DevOps"
+        "Azure DevOps",
+        "SAFe",
+        "OKRs"
       ]
     }
   ],
