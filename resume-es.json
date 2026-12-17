@@ -170,7 +170,7 @@
     {
       "name": "Liderazgo de Equipos y Entrega",
       "level": "Advanced",
-      "levelDisplay": "Nivel avanzado",
+      "levelDisplay": "Avanzado",
       "keywords": [
         "Liderazgo de equipos",
         "Gestión de proyectos",
@@ -189,7 +189,7 @@
     {
       "name": "Distributed environments",
       "level": "Advanced",
-      "levelDisplay": "Nivel avanzado",
+      "levelDisplay": "Avanzado",
       "keywords": [
         "Docker",
         "Kubernetes",
@@ -206,7 +206,7 @@
     {
       "name": "Arquitecto de sistemas AWS",
       "level": "Advanced",
-      "levelDisplay": "Nivel avanzado",
+      "levelDisplay": "Avanzado",
       "keywords": [
         "SQS",
         "SNS",
@@ -226,7 +226,7 @@
     {
       "name": "Desarrollo Node.js Backend",
       "level": "Intermediate",
-      "levelDisplay": "Nivel intermedio",
+      "levelDisplay": "Intermedio",
       "keywords": [
         "TypeScript",
         "Node.js",
@@ -316,7 +316,7 @@
     {
       "name": "Arquitecto de sistemas de otros sistemas cloud",
       "level": "Intermediate",
-      "levelDisplay": "Nivel intermedio",
+      "levelDisplay": "Intermedio",
       "keywords": [
         "Google Cloud",
         "Microsoft Azure",
@@ -331,7 +331,7 @@
     {
       "name": "Mobile development",
       "level": "Advanced",
-      "levelDisplay": "Nivel avanzado",
+      "levelDisplay": "Avanzado",
       "keywords": [
         "Android",
         "Kotlin",

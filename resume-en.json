@@ -244,7 +244,7 @@
     {
       "name": "Frontend",
       "level": "Master",
-      "levelDisplay": "Master",
+      "levelDisplay": "Expert",
       "keywords": [
         "TypeScript",
         "React",
@@ -262,7 +262,7 @@
     {
       "name": "Async development",
       "level": "Master",
-      "levelDisplay": "Master",
+      "levelDisplay": "Expert",
       "keywords": [
         "AMQP",
         "CQRS",
@@ -279,7 +279,7 @@
     {
       "name": "Java Backend Development",
       "level": "Master",
-      "levelDisplay": "Master",
+      "levelDisplay": "Expert",
       "keywords": [
         "Java",
         "Kotlin",
@@ -298,7 +298,7 @@
     {
       "name": ".NET Backend Development",
       "level": "Master",
-      "levelDisplay": "Master",
+      "levelDisplay": "Expert",
       "keywords": [
         "C#",
         ".NET 8",
@@ -348,7 +348,7 @@
     {
       "name": "PHP Backend Development",
       "level": "Master",
-      "levelDisplay": "Master",
+      "levelDisplay": "Expert",
       "keywords": [
         "PHP 8",
         "Symfony",
