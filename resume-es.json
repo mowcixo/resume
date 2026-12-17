@@ -6,7 +6,7 @@
     "image": "https://raw.githubusercontent.com/mowcixo/resume/master/photo.jpg",
     "email": "moigramary@gmail.com",
     "phone": "+34 687800099",
-    "summary": "Amante de la tecnología con más de 19 años de experiencia creando proyectos y liderando transformaciones de proyectos. Autodidacta, siempre en busca de nuevos retos y tecnologías.",
+    "summary": "Tech Lead Full Stack con más de 19 años diseñando y entregando sistemas distribuidos en Java, .NET, Node.js y frontends modernos (Angular/React). Lideré equipos de 6+ personas, migré monolitos a microservicios y definí la arquitectura cloud en AWS y Azure. Autodidacta y orientado a producto, enfocado en resultados medibles.",
     "location": {
       "countryCode": "ES",
       "address": "Paradela 68A",
@@ -29,10 +29,12 @@
     {
       "name": "Marosa",
       "position": "CTO",
-      "startDate": "2021-02-28",
+      "startDate": "2021-02-01",
       "endDate": "2023-01-08",
       "highlights": [
-        "Crear el departamento de I+D"
+        "Creé el departamento de I+D desde cero",
+        "Migré los despliegues en AWS y el SCM a cuentas propias de la empresa",
+        "Escalé el equipo de desarrollo a 6+ personas y desglosé el monolito en microservicios"
       ],
       "summary": "La compañía no tenía un departamento de desarrollo, por lo que entré para hacerme cargo de dos proyectos principales, entregados por consultorías, para seguir creando funcionalidades y manteniendo las existentes.\n\nLos primeros 8 meses, mi principal responsabilidad fue migrar los despliegues en AWS del tenant de la consultora, al tenant de Marosa, migrar el SCM a la cuenta de GitHub de Marosa y organizar el primer año de desarrollo. A partir del primer año, construí un equipo de más de 6 desarrolladores para desglosar el monolito del proyecto principal en múltiples microservicios interconectados y mejorar el despliegue para balancearlo y hacerlo horizontal, utilizando Java & Spring Boot como backend y Angular 11+ como frontend.",
       "url": "https://www.linkedin.com/company/marosa/",
@@ -41,8 +43,8 @@
     {
       "name": "webBeta",
       "position": "Desarrollador Full Stack",
-      "startDate": "2012-10-31",
-      "endDate": "2021-08-31",
+      "startDate": "2012-10-01",
+      "endDate": "2021-08-01",
       "highlights": [
         "Cofundador de la empresa"
       ],
@@ -51,10 +53,10 @@
     {
       "name": "GLS",
       "position": "Desarrollador Full Stack",
-      "startDate": "2020-08-31",
-      "endDate": "2021-02-28",
+      "startDate": "2020-08-01",
+      "endDate": "2021-02-01",
       "highlights": [
-        "Mantener y mejorar sus herramientas internas"
+        "Mantuve y mejoré sus herramientas internas"
       ],
       "summary": "Como empresa internacional de paquetería manejan un tráfico de grandes cantidades de datos diariamente, mi trabajo diario se basaba en mejorar el consumo de datos de su intranet y buscar maneras de acelerar las herramientas de mailing y sus herramientas de geoposicionamiento de transportistas. El stack tecnológico de la compañía es ASP.NET para el backend y Knockout.js/Angular para el frontend.",
       "url": "https://www.linkedin.com/company/gls/"
@@ -62,10 +64,10 @@
     {
       "name": "Serinfer S.L. (ahora Nextlane)",
       "position": "Tech Lead Web",
-      "startDate": "2016-10-31",
-      "endDate": "2020-08-31",
+      "startDate": "2016-10-01",
+      "endDate": "2020-08-01",
       "highlights": [
-        "Crear desde cero el primer proyecto con arquitectura horizontal de la empresa."
+        "Creé desde cero la primera arquitectura horizontal de la empresa"
       ],
       "summary": "Responsable de la reestructuración y puesta a punto para venta de un proyecto SaaS, escrito en Java/Scala (Play! Framework).\n\nResponsable de la arquitectura y ciclo de un proyecto SaaS, escrito en .NET Core 3.2/.NET 5 en el entorno backend y Angular con arquitectura de efectos usando NgDux en el entorno frontend.\n\nTodos los proyectos relacionados con el sector automovilístico.",
       "url": "https://www.nextlane.com/",
@@ -74,10 +76,10 @@
     {
       "name": "Marine Instruments",
       "position": "Analista programador",
-      "startDate": "2009-06-30",
-      "endDate": "2012-09-30",
+      "startDate": "2009-06-01",
+      "endDate": "2012-09-01",
       "highlights": [
-        "Aceleré la comunicación con los proveedores satelitarios, mejorando el alta de los dispositivos satelitarios de 50 por semana a más de 500."
+        "Aceleré la configuración de dispositivos satelitales de 50 a más de 500 por semana"
       ],
       "summary": "Responsable de la creación y desarrollo de la Intranet, comunicación con los proveedores satelitarios de Iridium y analizar nuevas soluciones I+D para manejar nuevos productos hardware de la compañía.\n\nLa compañía tiene múltiples stacks tecnológicos en el departamento de desarrollo, usando C++, .NET, Node.js y Java para crear y mantener diferentes proyectos.",
       "url": "https://www.marineinstruments.es/",
@@ -86,8 +88,8 @@
     {
       "name": "Serinfer S.L. (ahora Nextlane)",
       "position": "Analista programador",
-      "startDate": "2008-09-30",
-      "endDate": "2009-06-30",
+      "startDate": "2008-09-01",
+      "endDate": "2009-06-01",
       "highlights": [
         "Creé desde cero una plataforma de elearning."
       ],
@@ -98,10 +100,10 @@
     {
       "name": "Sincronize.com",
       "position": "Tech Lead",
-      "startDate": "2003-10-31",
-      "endDate": "2008-09-30",
+      "startDate": "2003-10-01",
+      "endDate": "2008-09-01",
       "highlights": [
-        "Cofundador de la empresa."
+        "Cofundador de la empresa"
       ],
       "summary": "Crear y mantener plataformas de gestión inmobiliaria y ecommerce. Ambas aplicaciones híbridas (escritorio y web), capaces de trabajar desconectadas y sincronizarse al volver a tener conexión. El backend estaba escrito con ASP.NET y JavaScript plano en el entorno frontend."
     }
@@ -112,9 +114,9 @@
       "institution": "IES Chan Do Monte",
       "area": "Informática",
       "studyType": "Técnico en Explotación de Sistemas Informáticos",
-      "startDate": "2004-12-31",
-      "endDate": "2006-12-31",
-      "score": "Remarkable",
+      "startDate": "2004-12-01",
+      "endDate": "2006-12-01",
+      "score": "Notable",
       "courses": [
         "Instalación, explotación y mantenimiento de redes locales, sistemas informáticos, aplicaciones informáticas y corporativas y sistemas operativos mono usuario y multiusuario. Operaciones con bases de datos de usuario y corporativas, instalación y mantenimiento de servicios internos, mantenimiento de portales de información."
       ]
@@ -123,9 +125,9 @@
       "institution": "CEAC",
       "area": "Ingeniería eléctrica y electrónica",
       "studyType": "Técnico electrónico",
-      "startDate": "2012-12-31",
-      "endDate": "2015-12-31",
-      "score": "Remarkable",
+      "startDate": "2012-12-01",
+      "endDate": "2015-12-01",
+      "score": "Notable",
       "courses": []
     }
   ],
@@ -341,7 +343,7 @@
   ],
   "meta": {
     "language": "es",
-    "version": "v1.0.0",
+    "version": "v1.1.0",
     "canonical": "https://github.com/jsonresume/resume-schema/blob/v1.0.0/schema.json"
   }
 }

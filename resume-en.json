@@ -6,7 +6,7 @@
     "image": "https://raw.githubusercontent.com/mowcixo/resume/master/photo.jpg",
     "email": "moigramary@gmail.com",
     "phone": "+34 687800099",
-    "summary": "Tech enthusiast with 19+ years of experience crafting projects and leading project transformations. Self taught, always seeking for new challenges and technologies.",
+    "summary": "Full Stack Tech Lead with 19+ years designing and delivering distributed systems across Java, .NET, Node.js and modern frontends (Angular/React). Led teams of 6+ engineers, migrated monoliths to microservices and owned cloud architecture on AWS and Azure. Self-taught and product-minded, focused on measurable outcomes.",
     "location": {
       "countryCode": "ES",
       "address": "Paradela 68A",
@@ -29,10 +29,12 @@
     {
       "name": "Marosa",
       "position": "CTO",
-      "startDate": "2021-02-28",
+      "startDate": "2021-02-01",
       "endDate": "2023-01-08",
       "highlights": [
-        "Started the R&D department"
+        "Founded the R&D department from scratch",
+        "Migrated AWS deployments and SCM to company-owned accounts",
+        "Scaled the engineering team to 6+ developers and split the monolith into microservices"
       ],
       "summary": "The company had no development department so they hire me to build a new department, taking charge of the two main projects delivered by consultancy companies.\n\nThe first 8 months my main responsibility was to migrate the AWS deployments from the consultancy company tenant to Marosa's one, migrate the SCM to Marosa's GitHub account and plan the first year of development. From the first year and so on, I built a team of 6+ developers to convert the main project monolith into multiple interconnected micro-services and improve the deployment to make it balanced and horizontal, using Java & Spring Boot as backend and Angular 11+ as frontend.",
       "url": "https://www.linkedin.com/company/marosa/",
@@ -41,20 +43,20 @@
     {
       "name": "webBeta",
       "position": "Full Stack Engineer",
-      "startDate": "2012-10-31",
-      "endDate": "2021-08-31",
+      "startDate": "2012-10-01",
+      "endDate": "2021-08-01",
       "highlights": [
         "Company cofounder"
       ],
-      "summary": "Analysing, building and handed out multiple projects for customers on different businesses like Sailing AR Maps applications, automotive applications, Mobile Games and Apps.\n\nAs the different customers preferences changed on any project we used multiple stacks: Java with Spring Boot, Android apps built with Kotlin, iOS apps built with ObjectiveC and Swift, PHP with Symfony framework, etcetera... We also offered training in new technologies to employees of development companies such as Prodware."
+      "summary": "Designed, built and delivered multiple projects for customers across different industries (sailing AR maps, automotive, mobile games and apps).\n\nAdapted the stack to each customer's needs: Java with Spring Boot, Android apps in Kotlin, iOS apps in Objective-C and Swift, PHP with Symfony, etc. Also delivered training on new technologies to employees of development companies such as Prodware."
     },
     {
       "name": "GLS",
       "position": "Full Stack Engineer",
-      "startDate": "2020-08-31",
-      "endDate": "2021-02-28",
+      "startDate": "2020-08-01",
+      "endDate": "2021-02-01",
       "highlights": [
-        "Mantain and improve their internal tools"
+        "Maintained and improved internal tooling"
       ],
       "summary": "As an international packaging company they have big amounts of data traffic each day, my day a day work was to improve data consumption of their intranet and search ways to speed up mailing and transporters geopositioning tooling.\n\nThe tech stack of the company is ASP.NET for the backend and Knockout.js/Angular for the frontend.",
       "url": "https://www.linkedin.com/company/gls/"
@@ -62,10 +64,10 @@
     {
       "name": "Serinfer S.L. (now Nextlane)",
       "position": "Web Tech Lead",
-      "startDate": "2016-10-31",
-      "endDate": "2020-08-31",
+      "startDate": "2016-10-01",
+      "endDate": "2020-08-01",
       "highlights": [
-        "Created from scratch the company's first project with an horizontal architecture."
+        "Created the company's first horizontally scalable architecture from scratch"
       ],
       "summary": "Responsible for restructuring and readiness for sale of SaaS project, written in Java/Scala (Play! Framework).\n\nResponsible for architecture and development cycle of SaaS project, written in .NET Core 3.2/.NET 5 at the backend level and Angular with effect architecture using NgDux at the frontend level.\n\nAll projects were related to the automotive sector.",
       "url": "https://www.nextlane.com/",
@@ -74,10 +76,10 @@
     {
       "name": "Marine Instruments",
       "position": "Programmer analyst",
-      "startDate": "2009-06-30",
-      "endDate": "2012-09-30",
+      "startDate": "2009-06-01",
+      "endDate": "2012-09-01",
       "highlights": [
-        "Accelerated the way to communicate with satellite providers, improving the satellitary devices setup from 50 devices per week to 500+."
+        "Accelerated satellite device setup from 50 to 500+ devices per week"
       ],
       "summary": "Responsible for Intranet building and development, communication with Iridium satellite providers and analyze new R&D solutions to handle new company hardware products. The company has a multiple stack development department, using C++, .NET, Node.js and Java to build and maintain different projects.",
       "url": "https://www.marineinstruments.es/",
@@ -86,8 +88,8 @@
     {
       "name": "Serinfer S.L. (now Nextlane)",
       "position": "Programmer analyst",
-      "startDate": "2008-09-30",
-      "endDate": "2009-06-30",
+      "startDate": "2008-09-01",
+      "endDate": "2009-06-01",
       "highlights": [
         "Built from scratch an elearning platform."
       ],
@@ -98,34 +100,34 @@
     {
       "name": "Sincronize.com",
       "position": "Tech Lead",
-      "startDate": "2003-10-31",
-      "endDate": "2008-09-30",
+      "startDate": "2003-10-01",
+      "endDate": "2008-09-01",
       "highlights": [
-        "Company cofounder."
+        "Company cofounder"
       ],
-      "summary": "Build and mantain real state and ecommerce platforms. Both hybrid (desktop and web) applications, capable of working offline and synchronize when online. Backend written in ASP.NET and plain JavaScript for frontend environment."
+      "summary": "Built and maintained real state and ecommerce platforms. Both hybrid (desktop and web) applications, capable of working offline and synchronize when online. Backend written in ASP.NET and plain JavaScript for frontend environment."
     }
   ],
   "volunteer": [],
   "education": [
     {
       "institution": "IES Chan Do Monte",
-      "area": "Computing sciences",
-      "studyType": "Técnico en Explotación de Sistemas Informáticos",
-      "startDate": "2004-12-31",
-      "endDate": "2006-12-31",
-      "score": "Remarkable",
+      "area": "Computer Science",
+      "studyType": "Computer Systems Technician",
+      "startDate": "2004-12-01",
+      "endDate": "2006-12-01",
+      "score": "Distinction",
       "courses": [
         "Installation, operation and maintenance of local networks, computer systems, computer and corporate applications and single-user and multi-user operating systems. Operations with user and corporate databases, installation and maintenance of internal services, maintenance of information portals."
       ]
     },
     {
       "institution": "CEAC",
-      "area": "Electric and electronic engineering",
-      "studyType": "Electronic technical",
-      "startDate": "2012-12-31",
-      "endDate": "2015-12-31",
-      "score": "Remarkable",
+      "area": "Electrical and Electronics Engineering",
+      "studyType": "Electronics Technician",
+      "startDate": "2012-12-01",
+      "endDate": "2015-12-01",
+      "score": "Distinction",
       "courses": []
     }
   ],
@@ -314,7 +316,7 @@
     },
     {
       "name": "Roberto Fernandez",
-      "reference": "Moises was our CTO. I coud talk thousand of hours about all the knowledge/experience he has, but more important than this, is that is someone in you can trust. We didn´t know anything about HTML5, Javascript, PHP... but Moises always reccomended us the best solution for our project, even it wasnt the best option for him. He always put the interests of the proyect before his own interests, and that is something to remark because is not easy to find people like him.\r\n\r\nDefinetly it was a huge success counting with him for our project."
+      "reference": "Moises was our CTO. I coud talk thousands of hours about all the knowledge/experience he has, but more important than this, is that is someone in you can trust. We didn´t know anything about HTML5, Javascript, PHP... but Moises always recommended us the best solution for our project, even it wasnt the best option for him. He always put the interests of the proyect before his own interests, and that is something to remark because is not easy to find people like him.\r\n\r\nDefinitely it was a huge success counting with him for our project."
     }
   ],
   "projects": [
@@ -341,7 +343,7 @@
   ],
   "meta": {
     "language": "en",
-    "version": "v1.0.0",
+    "version": "v1.1.0",
     "canonical": "https://github.com/jsonresume/resume-schema/blob/v1.0.0/schema.json"
   }
 }
