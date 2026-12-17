@@ -44,39 +44,11 @@ jobs:
       - name: Generate resume HTML - ES
         run: npm run build:es
 
-      - name: Prepare PDF payload - EN
-        run: node scripts/make-pdfshift.js resume-en.html pdfshift-en.json
+      - name: Install Playwright browsers
+        run: npx playwright install --with-deps chromium
 
-      - name: Prepare PDF payload - ES
-        run: node scripts/make-pdfshift.js resume-es.html pdfshift-es.json
-
-      - name: Generate resume PDF - EN
-        env:
-          PDFSHIFT_API_KEY: ${{ secrets.PDFSHIFT_API_KEY }}
-        run: |
-          if [ -z "${PDFSHIFT_API_KEY}" ]; then
-            echo "PDFSHIFT_API_KEY not set; skipping PDF generation."
-            exit 0
-          fi
-          curl -sS -u "api:${PDFSHIFT_API_KEY}" \
-            --request POST https://api.pdfshift.io/v3/convert/pdf \
-            --header "Content-Type: application/json" \
-            --data-binary '@./pdfshift-en.json' \
-            -o ./resume-en.pdf
-
-      - name: Generate resume PDF - ES
-        env:
-          PDFSHIFT_API_KEY: ${{ secrets.PDFSHIFT_API_KEY }}
-        run: |
-          if [ -z "${PDFSHIFT_API_KEY}" ]; then
-            echo "PDFSHIFT_API_KEY not set; skipping PDF generation."
-            exit 0
-          fi
-          curl -sS -u "api:${PDFSHIFT_API_KEY}" \
-            --request POST https://api.pdfshift.io/v3/convert/pdf \
-            --header "Content-Type: application/json" \
-            --data-binary '@./pdfshift-es.json' \
-            -o ./resume-es.pdf
+      - name: Generate resume PDFs
+        run: npm run build:pdf
 
       - name: Get current date
         id: date
@@ -92,8 +64,6 @@ jobs:
             resume-es.html
             resume-en.pdf
             resume-es.pdf
-            pdfshift-en.json
-            pdfshift-es.json
           fail_on_unmatched_files: false
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -102,7 +72,7 @@ jobs:
         run: |
           mkdir -p build/assets
           cp resume-en.html resume-es.html build/
-          cp resume-en.pdf resume-es.pdf build/assets/ 2>/dev/null || true
+          cp resume-en.pdf resume-es.pdf build/assets/
 
       - name: Deploy to GitHub Pages
         uses: JamesIves/github-pages-deploy-action@v4
