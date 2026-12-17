@@ -169,11 +169,6 @@ em { color: var(--color-muted); font-style: normal; }
   gap: 0.4rem 1rem;
 }
 
-.courses {
-  padding-left: 1.25rem;
-  padding-top: 0.5rem;
-}
-
 .work-item:hover, .education-item:hover { border-left-color: var(--color-primary); }
 
 .work-item header, .education-item header, .project-item header, .publication-item header, .volunteer-item header {
@@ -312,13 +307,14 @@ em { color: var(--color-muted); font-style: normal; }
 }
 
 .courses {
-  padding-left: 1rem;
+  padding-left: 0;
   margin-left: 0;
+  padding-top: 0.5rem;
 }
 
 .courses li {
   display: block;
-  padding: 0.4rem 0;
+  padding: 0.4rem 0.75rem;
   font-size: 0.85rem;
   line-height: 1.5;
   color: var(--color-text);

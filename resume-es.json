@@ -6,7 +6,7 @@
     "image": "https://raw.githubusercontent.com/mowcixo/resume/master/image-cv.png",
     "email": "moigramary@gmail.com",
     "phone": "+34 687800099",
-    "summary": "Tech Lead Full Stack con más de 23 años diseñando y entregando sistemas distribuidos en Java, .NET, Node.js y frontends modernos (Angular/React). Lideré equipos de 6+ personas, migré monolitos a microservicios y definí la arquitectura cloud en AWS y Azure. Autodidacta y orientado a producto, enfocado en resultados medibles.",
+    "summary": "Tech Lead Full Stack con más de 23 años diseñando y entregando sistemas distribuidos en Java, .NET, Node.js y frontends modernos (Angular/React), incluyendo soluciones de IA agéntica y LLM. Lideré equipos de 6+ personas, migré monolitos a microservicios y definí la arquitectura cloud en AWS y Azure. Autodidacta y orientado a producto, enfocado en resultados medibles.",
     "location": {
       "countryCode": "ES",
       "address": "Paradela 68A",
@@ -155,6 +155,28 @@
     }
   ],
   "skills": [
+    {
+      "name": "IA Agéntica y Sistemas LLM",
+      "level": "Advanced",
+      "levelDisplay": "Avanzado",
+      "keywords": [
+        "IA Agéntica",
+        "Model Context Protocol (MCP)",
+        "Integración de LLM",
+        "Construcción de modelos",
+        "RAG",
+        "Ingeniería de contexto",
+        "Ingeniería de prompts",
+        "Arquitectura de agentes",
+        "Uso de herramientas y function calling",
+        "LangGraph",
+        "CrewAI",
+        "Desarrollo dirigido por especificaciones",
+        "IA constitucional",
+        "API de OpenAI",
+        "Anthropic Claude"
+      ]
+    },
     {
       "name": "Desarrollo Java Backend",
       "level": "Master",
