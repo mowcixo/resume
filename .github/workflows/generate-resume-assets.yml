@@ -51,18 +51,22 @@ jobs:
         run: node scripts/make-pdfshift.js resume-es.html pdfshift-es.json
 
       - name: Generate resume PDF - EN
-        if: ${{ secrets.PDFSHIFT_API_KEY != '' }}
+        if: ${{ env.PDFSHIFT_API_KEY != '' }}
+        env:
+          PDFSHIFT_API_KEY: ${{ secrets.PDFSHIFT_API_KEY }}
         run: |
-          curl -sS -u "api:${{ secrets.PDFSHIFT_API_KEY }}" \
+          curl -sS -u "api:${PDFSHIFT_API_KEY}" \
             --request POST https://api.pdfshift.io/v3/convert/pdf \
             --header "Content-Type: application/json" \
             --data-binary '@./pdfshift-en.json' \
             -o ./resume-en.pdf
 
       - name: Generate resume PDF - ES
-        if: ${{ secrets.PDFSHIFT_API_KEY != '' }}
+        if: ${{ env.PDFSHIFT_API_KEY != '' }}
+        env:
+          PDFSHIFT_API_KEY: ${{ secrets.PDFSHIFT_API_KEY }}
         run: |
-          curl -sS -u "api:${{ secrets.PDFSHIFT_API_KEY }}" \
+          curl -sS -u "api:${PDFSHIFT_API_KEY}" \
             --request POST https://api.pdfshift.io/v3/convert/pdf \
             --header "Content-Type: application/json" \
             --data-binary '@./pdfshift-es.json' \
