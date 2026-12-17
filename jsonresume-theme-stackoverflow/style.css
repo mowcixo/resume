@@ -158,6 +158,10 @@ em { color: var(--color-muted); font-style: normal; }
   box-shadow: 0 2px 8px rgba(0,0,0,0.06);
 }
 
+.education-item {
+  border-radius: 4px;
+}
+
 .work-item:hover, .education-item:hover { border-left-color: var(--color-primary); }
 
 .work-item header, .education-item header, .project-item header, .publication-item header, .volunteer-item header {
@@ -169,9 +173,21 @@ em { color: var(--color-muted); font-style: normal; }
   margin-bottom: 0.25rem;
 }
 
-.position, .studyType, .area, .title, .name { font-weight: 600; color: var(--color-text); }
+.position, .title, .name { font-weight: 600; color: var(--color-text); }
 
-.company, .institution, .organization, .awarder {
+.studyType, .area {
+  color: var(--color-muted);
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.institution {
+  color: var(--color-text);
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+
+.company, .organization, .awarder {
   color: var(--color-muted);
   font-weight: 500;
 }

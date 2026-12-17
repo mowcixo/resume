@@ -13,6 +13,11 @@
       {{/if}}
       <header class="clear">
         <div class="header-left">
+          {{#if institution}}
+          <div class="institution {{@root.resume.meta.language}}">
+            {{institution}}
+          </div>
+          {{/if}}
           {{#if studyType}}
           <div class="studyType">
             {{studyType}}
@@ -21,11 +26,6 @@
           {{#if area}}
           <div class="area">
             {{area}}
-          </div>
-          {{/if}}
-          {{#if institution}}
-          <div class="institution {{@root.resume.meta.language}}">
-            {{institution}}
           </div>
           {{/if}}
         </div>
