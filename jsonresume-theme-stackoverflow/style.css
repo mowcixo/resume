@@ -3,10 +3,10 @@
  *******************************************/
 
 :root {
-  --color-primary: #1d4ed8;
-  --color-primary-dark: #1e40af;
-  --color-text: #111827;
-  --color-muted: #374151;
+  --color-primary: #1e40af;
+  --color-primary-dark: #1e3a8a;
+  --color-text: #000000;
+  --color-muted: #1f2937;
   --color-border: #e5e7eb;
   --color-bg-soft: #f3f4f6;
   --color-summary-bg: #eff6ff;
