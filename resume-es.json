@@ -27,6 +27,18 @@
   },
   "work": [
     {
+      "name": "Avanade",
+      "position": "Líder Técnico",
+      "startDate": "2023-01-01",
+      "highlights": [
+        "Lidero un equipo de 5 personas en varios proyectos de clientes",
+        "Colaboro mano a mano con el arquitecto del cliente en diseño y entrega"
+      ],
+      "summary": "Actúo como Líder Técnico en diferentes proyectos de clientes: lidero un equipo de 5 personas y colaboro estrechamente con el arquitecto del cliente en el diseño, planificación y entrega de soluciones.",
+      "url": "https://www.avanade.com/",
+      "location": "España"
+    },
+    {
       "name": "Marosa",
       "position": "CTO",
       "startDate": "2021-02-01",
