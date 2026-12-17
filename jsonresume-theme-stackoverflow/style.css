@@ -3,10 +3,10 @@
  *******************************************/
 
 :root {
-  --color-primary: #2563eb;
-  --color-primary-dark: #1d4ed8;
-  --color-text: #1f2937;
-  --color-muted: #6b7280;
+  --color-primary: #1d4ed8;
+  --color-primary-dark: #1e40af;
+  --color-text: #111827;
+  --color-muted: #374151;
   --color-border: #e5e7eb;
   --color-bg-soft: #f3f4f6;
   --color-summary-bg: #eff6ff;
@@ -32,11 +32,11 @@ html, body {
   margin: 0;
   padding: 0;
   font-family: var(--font-sans);
-  font-size: 14px;
+  font-size: 15px;
   color: var(--color-text);
   font-weight: 400;
   letter-spacing: 0;
-  line-height: 1.55;
+  line-height: 1.6;
   text-align: left;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
