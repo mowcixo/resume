@@ -168,6 +168,25 @@
       ]
     },
     {
+      "name": "Team Leadership & Delivery",
+      "level": "Advanced",
+      "levelDisplay": "Advanced",
+      "keywords": [
+        "Team Leadership",
+        "Project Management",
+        "Agile Delivery",
+        "Scrum",
+        "Kanban",
+        "Mentoring",
+        "Stakeholder Management",
+        "Roadmap Planning",
+        "OKRs",
+        "Jira",
+        "Confluence",
+        "Azure DevOps"
+      ]
+    },
+    {
       "name": "Distributed environments",
       "level": "Advanced",
       "levelDisplay": "Advanced",
@@ -338,25 +357,6 @@
         "API Platform",
         "Composer",
         "PHPUnit"
-      ]
-    },
-    {
-      "name": "Team Leadership & Delivery",
-      "level": "Advanced",
-      "levelDisplay": "Advanced",
-      "keywords": [
-        "Team Leadership",
-        "Project Management",
-        "Agile Delivery",
-        "Scrum",
-        "Kanban",
-        "Mentoring",
-        "Stakeholder Management",
-        "Roadmap Planning",
-        "OKRs",
-        "Jira",
-        "Confluence",
-        "Azure DevOps"
       ]
     }
   ],

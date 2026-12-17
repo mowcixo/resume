@@ -168,6 +168,25 @@
       ]
     },
     {
+      "name": "Liderazgo de Equipos y Entrega",
+      "level": "Advanced",
+      "levelDisplay": "Nivel avanzado",
+      "keywords": [
+        "Liderazgo de equipos",
+        "Gestión de proyectos",
+        "Entrega ágil",
+        "Scrum",
+        "Kanban",
+        "Mentoría",
+        "Gestión de stakeholders",
+        "Planificación de roadmap",
+        "OKRs",
+        "Jira",
+        "Confluence",
+        "Azure DevOps"
+      ]
+    },
+    {
       "name": "Distributed environments",
       "level": "Advanced",
       "levelDisplay": "Nivel avanzado",
@@ -338,25 +357,6 @@
         "API Platform",
         "Composer",
         "PHPUnit"
-      ]
-    },
-    {
-      "name": "Liderazgo de Equipos y Entrega",
-      "level": "Advanced",
-      "levelDisplay": "Nivel avanzado",
-      "keywords": [
-        "Liderazgo de equipos",
-        "Gestión de proyectos",
-        "Entrega ágil",
-        "Scrum",
-        "Kanban",
-        "Mentoría",
-        "Gestión de stakeholders",
-        "Planificación de roadmap",
-        "OKRs",
-        "Jira",
-        "Confluence",
-        "Azure DevOps"
       ]
     }
   ],
