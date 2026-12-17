@@ -6,17 +6,21 @@
     "validate": "resume validate -r resume-en.json && resume validate -r resume-es.json",
     "build:en": "resume export resume-en.html -r resume-en.json -t ./jsonresume-theme-stackoverflow",
     "build:es": "resume export resume-es.html -r resume-es.json -t ./jsonresume-theme-stackoverflow",
+    "build:pdf": "node scripts/generate-pdf.js",
     "build": "npm run build:en && npm run build:es",
     "serve:en": "resume serve -r resume-en.json -t ./jsonresume-theme-stackoverflow",
     "serve:es": "resume serve -r resume-es.json -t ./jsonresume-theme-stackoverflow"
   },
   "dependencies": {
-    "resume-cli": "^3.0.8",
     "handlebars": "^4.7.7",
-    "moment": "^2.29.2"
+    "moment": "^2.29.2",
+    "resume-cli": "^3.0.8"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/mowcixo/resume.git"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.0"
   }
 }
