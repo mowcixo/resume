@@ -23,11 +23,11 @@ npm run build:es        # only Spanish
 npm run serve:en        # preview at http://localhost:4000
 ```
 
-## GitHub Actions secrets
+## PDF generation
 
-- `PDFSHIFT_API_KEY`: optional. When set, the workflow also generates `resume-en.pdf` and
-  `resume-es.pdf` through the [PDFShift](https://pdfshift.io/) API. When unset, only the HTML
-  assets are published.
+PDFs are generated in CI with [Playwright](https://playwright.dev/) (Chromium), so no external
+API key is required. Locally you can run `npm run build:pdf` after installing a Chromium-based
+browser (set `CHROME_PATH` if it is not on your PATH).
 
 ## Links
 
