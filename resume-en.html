@@ -36,7 +36,7 @@
     --color-bg-soft: #1f2937;
     --color-summary-bg: #1e3a5f;
   }
-  body { background: #111827; }
+  body { background: #111827 !important; }
 }
 
 * { box-sizing: border-box; }
@@ -158,10 +158,17 @@ em { color: var(--color-muted); font-style: normal; }
 
 /* Work / Education items */
 .work-item, .education-item, .project-item, .publication-item, .volunteer-item {
-  padding: 0.75rem 0 0.75rem 1rem;
-  border-left: 2px solid var(--color-border);
+  padding: 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background: var(--color-bg-soft);
   margin-bottom: 1rem;
-  transition: border-color 0.2s ease;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.work-item:hover, .education-item:hover {
+  border-color: var(--color-primary);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
 }
 
 .work-item:hover, .education-item:hover { border-left-color: var(--color-primary); }
@@ -338,7 +345,12 @@ em { color: var(--color-muted); font-style: normal; }
     break-after: avoid;
     page-break-after: avoid;
   }
-  .work-item, .education-item { border-left: none; padding-left: 0; }
+  .work-item, .education-item, .project-item, .publication-item, .volunteer-item {
+    border: none;
+    background: transparent;
+    box-shadow: none;
+    padding: 0.5rem 0;
+  }
   #skills, #languages, #interests { grid-template-columns: repeat(3, 1fr); }
   .keywords li, .courses li {
     background: transparent;
