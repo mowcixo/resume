@@ -168,6 +168,67 @@
       ]
     },
     {
+      "name": "Distributed environments",
+      "level": "Advanced",
+      "levelDisplay": "Advanced",
+      "keywords": [
+        "Docker",
+        "Open Shift",
+        "Kubernetes"
+      ]
+    },
+    {
+      "name": "AWS System Architect",
+      "level": "Advanced",
+      "levelDisplay": "Advanced",
+      "keywords": [
+        "SQS",
+        "S3",
+        "EC2",
+        "MSK",
+        "EKS",
+        "ECS"
+      ]
+    },
+    {
+      "name": "Node.js Backend Development",
+      "level": "Intermediate",
+      "levelDisplay": "Intermediate",
+      "keywords": [
+        "Node.js",
+        "Express",
+        "NestJS",
+        "Next.js",
+        "TypeORM"
+      ]
+    },
+    {
+      "name": "Frontend",
+      "level": "Master",
+      "levelDisplay": "Master",
+      "keywords": [
+        "Angular",
+        "NgDux",
+        "React",
+        "Redux",
+        "Vue.js"
+      ]
+    },
+    {
+      "name": "Async development",
+      "level": "Master",
+      "levelDisplay": "Master",
+      "keywords": [
+        "AMQP",
+        "CQRS",
+        "Rabbit MQ",
+        "Apache Kafka",
+        "AWS SQS",
+        "Azure Storage Queues",
+        "Azure Service Bus"
+      ]
+    },
+    {
       "name": "Java Backend Development",
       "level": "Master",
       "levelDisplay": "Master",
@@ -195,68 +256,6 @@
       ]
     },
     {
-      "name": "Node.js Backend Development",
-      "level": "Intermediate",
-      "levelDisplay": "Intermediate",
-      "keywords": [
-        "Node.js",
-        "Express",
-        "NestJS",
-        "Next.js",
-        "TypeORM"
-      ]
-    },
-    {
-      "name": "PHP Backend Development",
-      "level": "Master",
-      "levelDisplay": "Master",
-      "keywords": [
-        "Symfony",
-        "Doctrine ORM",
-        "Laravel",
-        "Composer"
-      ]
-    },
-    {
-      "name": "Async development",
-      "level": "Master",
-      "levelDisplay": "Master",
-      "keywords": [
-        "AMQP",
-        "CQRS",
-        "Rabbit MQ",
-        "Apache Kafka",
-        "AWS SQS",
-        "Azure Storage Queues",
-        "Azure Service Bus"
-      ]
-    },
-    {
-      "name": "Frontend",
-      "level": "Master",
-      "levelDisplay": "Master",
-      "keywords": [
-        "Angular",
-        "NgDux",
-        "React",
-        "Redux",
-        "Vue.js"
-      ]
-    },
-    {
-      "name": "AWS System Architect",
-      "level": "Advanced",
-      "levelDisplay": "Advanced",
-      "keywords": [
-        "SQS",
-        "S3",
-        "EC2",
-        "MSK",
-        "EKS",
-        "ECS"
-      ]
-    },
-    {
       "name": "Other cloud systems architect",
       "level": "Intermediate",
       "levelDisplay": "Intermediate",
@@ -279,13 +278,14 @@
       ]
     },
     {
-      "name": "Distributed environments",
-      "level": "Advanced",
-      "levelDisplay": "Advanced",
+      "name": "PHP Backend Development",
+      "level": "Master",
+      "levelDisplay": "Master",
       "keywords": [
-        "Docker",
-        "Open Shift",
-        "Kubernetes"
+        "Symfony",
+        "Doctrine ORM",
+        "Laravel",
+        "Composer"
       ]
     },
     {
