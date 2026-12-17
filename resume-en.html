@@ -290,6 +290,16 @@ em { color: var(--color-muted); font-style: normal; }
   body { background: #fff; color: #000; }
   #resume { max-width: none; padding: 0.5rem; }
   a { color: #000; text-decoration: none; }
+  /* Avoid splitting blocks across pages */
+  .work-item, .education-item, .project-item, .publication-item, .volunteer-item,
+  .reference .item, #skills .item, #languages .item, #interests .item {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .section > header, .section-title {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
   .work-item, .education-item { border-left: none; padding-left: 0; }
   #skills, #languages, #interests { grid-template-columns: repeat(3, 1fr); }
   .keywords li, .courses li {
