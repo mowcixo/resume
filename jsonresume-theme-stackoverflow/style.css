@@ -300,6 +300,11 @@ em { color: var(--color-muted); font-style: normal; }
   margin: 0;
 }
 
+.courses {
+  padding-left: 1rem;
+  margin-left: 0;
+}
+
 .courses li {
   display: block;
   padding: 0.4rem 0;
