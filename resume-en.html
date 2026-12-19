@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Moisés Gramary Barbosa - Full Stack Tech Lead</title>
-    <meta name="description" content="Full Stack Tech Lead with 23+ years designing and delivering distributed systems across Java, .NET, Node.js and modern frontends (Angular/React). Led teams of 6+ engineers, migrated monoliths to microservices and owned cloud architecture on AWS and Azure. Self-taught and product-minded, focused on measurable outcomes." />
+    <meta name="description" content="Full Stack Tech Lead with 23+ years designing and delivering distributed systems across Java, .NET, Node.js and modern frontends (Angular/React), including agentic AI and LLM-based solutions. Led teams of 6+ engineers, migrated monoliths to microservices and owned cloud architecture on AWS and Azure. Self-taught and product-minded, focused on measurable outcomes." />
     <meta name="theme-color" content="#2563eb" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -69,6 +69,47 @@ em { color: var(--color-muted); font-style: normal; }
   max-width: 880px;
   margin: 0 auto;
   padding: 2.5rem 2rem;
+}
+
+/* Top bar (HTML only) */
+.top-bar {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  display: flex;
+  gap: 0.5rem;
+  z-index: 1000;
+}
+
+.top-bar__link,
+.top-bar__btn {
+  padding: 0.45rem 0.9rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid var(--color-border);
+  background: var(--color-bg-soft);
+  color: var(--color-text);
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.top-bar__link:hover,
+.top-bar__btn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.top-bar__btn {
+  background: var(--color-primary);
+  color: #fff;
+  border-color: var(--color-primary);
+}
+
+.top-bar__btn:hover {
+  background: var(--color-primary-dark);
+  color: #fff;
 }
 
 /* Header */
@@ -182,18 +223,13 @@ em { color: var(--color-muted); font-style: normal; }
   gap: 0.4rem 1rem;
 }
 
-.courses {
-  padding-left: 1.25rem;
-  padding-top: 0.5rem;
-}
-
 .work-item:hover, .education-item:hover { border-left-color: var(--color-primary); }
 
 .work-item header, .education-item header, .project-item header, .publication-item header, .volunteer-item header {
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-between;
   align-items: baseline;
+  justify-content: flex-start;
   gap: 0.25rem 1rem;
   margin-bottom: 0.25rem;
 }
@@ -325,13 +361,14 @@ em { color: var(--color-muted); font-style: normal; }
 }
 
 .courses {
-  padding-left: 1rem;
+  padding-left: 0;
   margin-left: 0;
+  padding-top: 0.5rem;
 }
 
 .courses li {
   display: block;
-  padding: 0.4rem 0;
+  padding: 0.4rem 0.75rem;
   font-size: 0.85rem;
   line-height: 1.5;
   color: var(--color-text);
@@ -375,6 +412,7 @@ em { color: var(--color-muted); font-style: normal; }
 
 /* Print */
 @media print {
+  .top-bar { display: none; }
   body { background: #fff; color: #000; }
   #resume { max-width: none; padding: 0.5rem; }
   a { color: #000; text-decoration: none; }
@@ -423,7 +461,12 @@ em { color: var(--color-muted); font-style: normal; }
     </style>
   </head>
   <body>
-  
+
+  <div class="top-bar">
+      <a class="top-bar__link" href="resume-es.html">Español</a>
+      <a class="top-bar__btn" href="resume-en.pdf" download="resume-en.pdf">Download PDF</a>
+  </div>
+
   <div id="resume">
     	<header id="header" class="clear">
     		<img class="image" src="https://raw.githubusercontent.com/mowcixo/resume/master/image-cv.png" alt="Moisés Gramary Barbosa" />
@@ -472,7 +515,7 @@ em { color: var(--color-muted); font-style: normal; }
     
     	<section class="section">
     		<section class="main-summary">
-    			<div><p>Full Stack Tech Lead with 23+ years designing and delivering distributed systems across Java, .NET, Node.js and modern frontends (Angular/React). Led teams of 6+ engineers, migrated monoliths to microservices and owned cloud architecture on AWS and Azure. Self-taught and product-minded, focused on measurable outcomes.</p></div>
+    			<div><p>Full Stack Tech Lead with 23+ years designing and delivering distributed systems across Java, .NET, Node.js and modern frontends (Angular/React), including agentic AI and LLM-based solutions. Led teams of 6+ engineers, migrated monoliths to microservices and owned cloud architecture on AWS and Azure. Self-taught and product-minded, focused on measurable outcomes.</p></div>
     		</section>
     	</section>
     
@@ -483,108 +526,65 @@ em { color: var(--color-muted); font-style: normal; }
     	<section id="skills">
     		<div class="item">
     			<h3 class="name">
-    				Java Backend Development
+    				Agentic AI &amp; LLM Systems
     			</h3>
     			 
-    			<div class="level master">
-    				<em>Master</em>
+    			<div class="level advanced">
+    				<em>Advanced</em>
     				<div class="bar"></div>
     			</div>
     			<ul class="keywords en">
-    				<li>Java</li>
-    				<li>Kotlin</li>
-    				<li>Spring Boot</li>
-    				<li>Play! Framework</li>
-    				<li>MapStruct</li>
-    				<li>Hibernate</li>
+    				<li>Agentic AI</li>
+    				<li>Model Context Protocol (MCP)</li>
+    				<li>Model Building</li>
+    				<li>RAG</li>
+    				<li>Constitutional AI</li>
     			</ul>
     		</div>
     		<div class="item">
     			<h3 class="name">
-    				.NET Backend Development
+    				Team Leadership &amp; Delivery
     			</h3>
     			 
-    			<div class="level master">
-    				<em>Master</em>
+    			<div class="level advanced">
+    				<em>Advanced</em>
     				<div class="bar"></div>
     			</div>
     			<ul class="keywords en">
-    				<li>C#</li>
-    				<li>NHibernate</li>
-    				<li>Entity Framework</li>
-    				<li>WCF</li>
-    				<li>WebApi</li>
-    				<li>AutoMapper</li>
-    				<li>FluentValidator</li>
+    				<li>Team Leadership</li>
+    				<li>Project Management</li>
+    				<li>Agile Delivery</li>
+    				<li>Scrum</li>
+    				<li>Kanban</li>
+    				<li>Mentoring</li>
+    				<li>Stakeholder Management</li>
+    				<li>Roadmap Planning</li>
+    				<li>OKRs</li>
+    				<li>Jira</li>
+    				<li>Confluence</li>
+    				<li>Azure DevOps</li>
     			</ul>
     		</div>
     		<div class="item">
     			<h3 class="name">
-    				Node.js Backend Development
+    				Distributed environments
     			</h3>
     			 
-    			<div class="level intermediate">
-    				<em>Intermediate</em>
+    			<div class="level advanced">
+    				<em>Advanced</em>
     				<div class="bar"></div>
     			</div>
     			<ul class="keywords en">
-    				<li>Node.js</li>
-    				<li>Express</li>
-    				<li>NestJS</li>
-    				<li>Next.js</li>
-    				<li>TypeORM</li>
-    			</ul>
-    		</div>
-    		<div class="item">
-    			<h3 class="name">
-    				PHP Backend Development
-    			</h3>
-    			 
-    			<div class="level master">
-    				<em>Master</em>
-    				<div class="bar"></div>
-    			</div>
-    			<ul class="keywords en">
-    				<li>Symfony</li>
-    				<li>Doctrine ORM</li>
-    				<li>Laravel</li>
-    				<li>Composer</li>
-    			</ul>
-    		</div>
-    		<div class="item">
-    			<h3 class="name">
-    				Async development
-    			</h3>
-    			 
-    			<div class="level master">
-    				<em>Master</em>
-    				<div class="bar"></div>
-    			</div>
-    			<ul class="keywords en">
-    				<li>AMQP</li>
-    				<li>CQRS</li>
-    				<li>Rabbit MQ</li>
-    				<li>Apache Kafka</li>
-    				<li>AWS SQS</li>
-    				<li>Azure Storage Queues</li>
-    				<li>Azure Service Bus</li>
-    			</ul>
-    		</div>
-    		<div class="item">
-    			<h3 class="name">
-    				Frontend
-    			</h3>
-    			 
-    			<div class="level master">
-    				<em>Master</em>
-    				<div class="bar"></div>
-    			</div>
-    			<ul class="keywords en">
-    				<li>Angular</li>
-    				<li>NgDux</li>
-    				<li>React</li>
-    				<li>Redux</li>
-    				<li>Vue.js</li>
+    				<li>Docker</li>
+    				<li>Kubernetes</li>
+    				<li>Helm</li>
+    				<li>Terraform</li>
+    				<li>ArgoCD</li>
+    				<li>OpenShift</li>
+    				<li>Prometheus</li>
+    				<li>Grafana</li>
+    				<li>CI/CD</li>
+    				<li>Infrastructure as Code</li>
     			</ul>
     		</div>
     		<div class="item">
@@ -598,11 +598,133 @@ em { color: var(--color-muted); font-style: normal; }
     			</div>
     			<ul class="keywords en">
     				<li>SQS</li>
+    				<li>SNS</li>
     				<li>S3</li>
     				<li>EC2</li>
+    				<li>Lambda</li>
+    				<li>API Gateway</li>
     				<li>MSK</li>
     				<li>EKS</li>
     				<li>ECS</li>
+    				<li>EventBridge</li>
+    				<li>CloudFormation</li>
+    				<li>IAM</li>
+    				<li>Step Functions</li>
+    			</ul>
+    		</div>
+    		<div class="item">
+    			<h3 class="name">
+    				Node.js Backend Development
+    			</h3>
+    			 
+    			<div class="level intermediate">
+    				<em>Intermediate</em>
+    				<div class="bar"></div>
+    			</div>
+    			<ul class="keywords en">
+    				<li>TypeScript</li>
+    				<li>Node.js</li>
+    				<li>NestJS</li>
+    				<li>Express</li>
+    				<li>Fastify</li>
+    				<li>Next.js</li>
+    				<li>tRPC</li>
+    				<li>GraphQL</li>
+    				<li>Prisma</li>
+    				<li>TypeORM</li>
+    				<li>Redis</li>
+    			</ul>
+    		</div>
+    		<div class="item">
+    			<h3 class="name">
+    				Frontend
+    			</h3>
+    			 
+    			<div class="level master">
+    				<em>Expert</em>
+    				<div class="bar"></div>
+    			</div>
+    			<ul class="keywords en">
+    				<li>TypeScript</li>
+    				<li>React</li>
+    				<li>Next.js</li>
+    				<li>Angular</li>
+    				<li>Vue.js</li>
+    				<li>Redux</li>
+    				<li>Zustand</li>
+    				<li>React Query</li>
+    				<li>Tailwind CSS</li>
+    				<li>Vite</li>
+    				<li>Jest</li>
+    			</ul>
+    		</div>
+    		<div class="item">
+    			<h3 class="name">
+    				Async development
+    			</h3>
+    			 
+    			<div class="level master">
+    				<em>Expert</em>
+    				<div class="bar"></div>
+    			</div>
+    			<ul class="keywords en">
+    				<li>AMQP</li>
+    				<li>CQRS</li>
+    				<li>Event Sourcing</li>
+    				<li>RabbitMQ</li>
+    				<li>Apache Kafka</li>
+    				<li>AWS SQS</li>
+    				<li>Azure Service Bus</li>
+    				<li>Redis Streams</li>
+    				<li>gRPC</li>
+    				<li>NATS</li>
+    			</ul>
+    		</div>
+    		<div class="item">
+    			<h3 class="name">
+    				Java Backend Development
+    			</h3>
+    			 
+    			<div class="level master">
+    				<em>Expert</em>
+    				<div class="bar"></div>
+    			</div>
+    			<ul class="keywords en">
+    				<li>Java</li>
+    				<li>Kotlin</li>
+    				<li>Spring Boot</li>
+    				<li>Spring Cloud</li>
+    				<li>Hibernate</li>
+    				<li>JPA</li>
+    				<li>MapStruct</li>
+    				<li>Gradle</li>
+    				<li>JUnit</li>
+    				<li>Microservices</li>
+    				<li>REST</li>
+    				<li>GraphQL</li>
+    			</ul>
+    		</div>
+    		<div class="item">
+    			<h3 class="name">
+    				.NET Backend Development
+    			</h3>
+    			 
+    			<div class="level master">
+    				<em>Expert</em>
+    				<div class="bar"></div>
+    			</div>
+    			<ul class="keywords en">
+    				<li>C#</li>
+    				<li>.NET 8</li>
+    				<li>ASP.NET Core</li>
+    				<li>Entity Framework</li>
+    				<li>NHibernate</li>
+    				<li>MediatR</li>
+    				<li>AutoMapper</li>
+    				<li>FluentValidation</li>
+    				<li>Minimal APIs</li>
+    				<li>gRPC</li>
+    				<li>CQRS</li>
     			</ul>
     		</div>
     		<div class="item">
@@ -618,6 +740,11 @@ em { color: var(--color-muted); font-style: normal; }
     				<li>Google Cloud</li>
     				<li>Microsoft Azure</li>
     				<li>Firebase</li>
+    				<li>Terraform</li>
+    				<li>Azure Functions</li>
+    				<li>Cloud Run</li>
+    				<li>Serverless</li>
+    				<li>BigQuery</li>
     			</ul>
     		</div>
     		<div class="item">
@@ -632,42 +759,33 @@ em { color: var(--color-muted); font-style: normal; }
     			<ul class="keywords en">
     				<li>Android</li>
     				<li>Kotlin</li>
+    				<li>Jetpack Compose</li>
     				<li>iOS</li>
     				<li>Swift</li>
-    				<li>ObjectiveC</li>
+    				<li>SwiftUI</li>
+    				<li>Objective-C</li>
+    				<li>React Native</li>
+    				<li>Flutter</li>
+    				<li>KMP</li>
     			</ul>
     		</div>
     		<div class="item">
     			<h3 class="name">
-    				Distributed environments
+    				PHP Backend Development
     			</h3>
     			 
-    			<div class="level advanced">
-    				<em>Advanced</em>
+    			<div class="level master">
+    				<em>Expert</em>
     				<div class="bar"></div>
     			</div>
     			<ul class="keywords en">
-    				<li>Docker</li>
-    				<li>Open Shift</li>
-    				<li>Kubernetes</li>
-    			</ul>
-    		</div>
-    		<div class="item">
-    			<h3 class="name">
-    				SCRUM Master
-    			</h3>
-    			 
-    			<div class="level advanced">
-    				<em>Advanced</em>
-    				<div class="bar"></div>
-    			</div>
-    			<ul class="keywords en">
-    				<li>SCRUM</li>
-    				<li>Kanban</li>
-    				<li>Jira</li>
-    				<li>Confluence</li>
-    				<li>Kanbanize</li>
-    				<li>Azure DevOps</li>
+    				<li>PHP 8</li>
+    				<li>Symfony</li>
+    				<li>Laravel</li>
+    				<li>Doctrine ORM</li>
+    				<li>API Platform</li>
+    				<li>Composer</li>
+    				<li>PHPUnit</li>
     			</ul>
     		</div>
     	</section>
@@ -689,12 +807,15 @@ em { color: var(--color-muted); font-style: normal; }
               <span class="endDate">- Current</span>
             </div>
             <div class="position">Technical Lead</div>
-            <div class="company en">Avanade</div>
+            <a class="company en" target="_blank" href="https://www.avanade.com/">Avanade</a>
           </header>
     
           <span class="fas fa-map-marker-alt"></span>
           <span class="location">Spain</span>
-           <div class="item" id="work-item">
+          <span class="website">
+            <span class="fas fa-external-link-alt"></span>
+            <a target="_blank" href="https://www.avanade.com/">https://www.avanade.com/</a>
+          </span>        <div class="item" id="work-item">
             <div class="summary"><p>Acting as Technical Lead across multiple client projects: leading a team of 5 engineers and collaborating closely with the client's architect to design, plan and deliver solutions.</p></div>
             <ul class="highlights">
               <li><p>Lead a team of 5 engineers across multiple client projects</p></li>
@@ -712,12 +833,15 @@ em { color: var(--color-muted); font-style: normal; }
               <span class="endDate">- Jan 2023</span>
             </div>
             <div class="position">CTO</div>
-            <div class="company en">Marosa</div>
+            <a class="company en" target="_blank" href="https://www.linkedin.com/company/marosa/">Marosa</a>
           </header>
     
           <span class="fas fa-map-marker-alt"></span>
           <span class="location">Vigo, Galicia, Spain</span>
-           <div class="item" id="work-item">
+          <span class="website">
+            <span class="fas fa-external-link-alt"></span>
+            <a target="_blank" href="https://www.linkedin.com/company/marosa/">https://www.linkedin.com/company/marosa/</a>
+          </span>        <div class="item" id="work-item">
             <div class="summary"><p>The company had no development department so they hire me to build a new department, taking charge of the two main projects delivered by consultancy companies.</p><p>The first 8 months my main responsibility was to migrate the AWS deployments from the consultancy company tenant to Marosa's one, migrate the SCM to Marosa's GitHub account and plan the first year of development. From the first year and so on, I built a team of 6+ developers to convert the main project monolith into multiple interconnected micro-services and improve the deployment to make it balanced and horizontal, using Java & Spring Boot as backend and Angular 11+ as frontend.</p></div>
             <ul class="highlights">
               <li><p>Founded the R&D department from scratch</p></li>
@@ -756,10 +880,13 @@ em { color: var(--color-muted); font-style: normal; }
               <span class="endDate">- Feb 2021</span>
             </div>
             <div class="position">Full Stack Engineer</div>
-            <div class="company en">GLS</div>
+            <a class="company en" target="_blank" href="https://www.linkedin.com/company/gls/">GLS</a>
           </header>
     
-           <div class="item" id="work-item">
+          <span class="website">
+            <span class="fas fa-external-link-alt"></span>
+            <a target="_blank" href="https://www.linkedin.com/company/gls/">https://www.linkedin.com/company/gls/</a>
+          </span>        <div class="item" id="work-item">
             <div class="summary"><p>As an international packaging company they have big amounts of data traffic each day, my day a day work was to improve data consumption of their intranet and search ways to speed up mailing and transporters geopositioning tooling.</p><p>The tech stack of the company is ASP.NET for the backend and Knockout.js/Angular for the frontend.</p></div>
             <ul class="highlights">
               <li><p>Maintained and improved internal tooling</p></li>
@@ -776,12 +903,15 @@ em { color: var(--color-muted); font-style: normal; }
               <span class="endDate">- Aug 2020</span>
             </div>
             <div class="position">Web Tech Lead</div>
-            <div class="company en">Serinfer S.L. (now Nextlane)</div>
+            <a class="company en" target="_blank" href="https://www.nextlane.com/">Serinfer S.L. (now Nextlane)</a>
           </header>
     
           <span class="fas fa-map-marker-alt"></span>
           <span class="location">Vigo, Galicia, Spain</span>
-           <div class="item" id="work-item">
+          <span class="website">
+            <span class="fas fa-external-link-alt"></span>
+            <a target="_blank" href="https://www.nextlane.com/">https://www.nextlane.com/</a>
+          </span>        <div class="item" id="work-item">
             <div class="summary"><p>Responsible for restructuring and readiness for sale of SaaS project, written in Java/Scala (Play! Framework).</p><p>Responsible for architecture and development cycle of SaaS project, written in .NET Core 3.2/.NET 5 at the backend level and Angular with effect architecture using NgDux at the frontend level.</p><p>All projects were related to the automotive sector.</p></div>
             <ul class="highlights">
               <li><p>Created the company's first horizontally scalable architecture from scratch</p></li>
@@ -798,12 +928,15 @@ em { color: var(--color-muted); font-style: normal; }
               <span class="endDate">- Sep 2012</span>
             </div>
             <div class="position">Programmer analyst</div>
-            <div class="company en">Marine Instruments</div>
+            <a class="company en" target="_blank" href="https://www.marineinstruments.es/">Marine Instruments</a>
           </header>
     
           <span class="fas fa-map-marker-alt"></span>
           <span class="location">Nigrán, Galicia, Spain</span>
-           <div class="item" id="work-item">
+          <span class="website">
+            <span class="fas fa-external-link-alt"></span>
+            <a target="_blank" href="https://www.marineinstruments.es/">https://www.marineinstruments.es/</a>
+          </span>        <div class="item" id="work-item">
             <div class="summary"><p>Responsible for Intranet building and development, communication with Iridium satellite providers and analyze new R&D solutions to handle new company hardware products. The company has a multiple stack development department, using C++, .NET, Node.js and Java to build and maintain different projects.</p></div>
             <ul class="highlights">
               <li><p>Accelerated satellite device setup from 50 to 500+ devices per week</p></li>
@@ -820,12 +953,15 @@ em { color: var(--color-muted); font-style: normal; }
               <span class="endDate">- Jun 2009</span>
             </div>
             <div class="position">Programmer analyst</div>
-            <div class="company en">Serinfer S.L. (now Nextlane)</div>
+            <a class="company en" target="_blank" href="https://www.nextlane.com/">Serinfer S.L. (now Nextlane)</a>
           </header>
     
           <span class="fas fa-map-marker-alt"></span>
           <span class="location">Vigo, Galicia, Spain</span>
-           <div class="item" id="work-item">
+          <span class="website">
+            <span class="fas fa-external-link-alt"></span>
+            <a target="_blank" href="https://www.nextlane.com/">https://www.nextlane.com/</a>
+          </span>        <div class="item" id="work-item">
             <div class="summary"><p>Responsible for maintenance of the internal management system and undertake demand projects all related to automotive sector.</p></div>
             <ul class="highlights">
               <li><p>Built from scratch an elearning platform.</p></li>
@@ -987,7 +1123,10 @@ em { color: var(--color-muted); font-style: normal; }
           <header class="clear">
             <div class="header-left">
               <span class="name">
-                CSS3 introduction conference
+                <span class="website">
+                  <span class="fas fa-external-link-alt"></span>
+                  <a target="_blank" href="http://webbeta.es/slide/css3/#/intro">CSS3 introduction conference</a>
+                </span>
               </span>
               <span class="publisher">
                 in GDG Vigo
