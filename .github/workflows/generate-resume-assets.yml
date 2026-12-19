@@ -73,6 +73,7 @@ jobs:
           mkdir -p build/assets
           cp resume-en.html resume-es.html build/
           cp resume-en.pdf resume-es.pdf build/assets/
+          cp resume-en.pdf resume-es.pdf build/
           cat > build/index.html <<'EOF'
           <!doctype html>
           <html lang="en">

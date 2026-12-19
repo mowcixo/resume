@@ -15,7 +15,17 @@
     </style>
   </head>
   <body>
-  
+
+  <div class="top-bar">
+    {{#if (eq resume.meta.language "en")}}
+      <a class="top-bar__link" href="resume-es.html">Español</a>
+      <a class="top-bar__btn" href="resume-en.pdf" download="resume-en.pdf">Download PDF</a>
+    {{else}}
+      <a class="top-bar__link" href="resume-en.html">English</a>
+      <a class="top-bar__btn" href="resume-es.pdf" download="resume-es.pdf">Descargar PDF</a>
+    {{/if}}
+  </div>
+
   <div id="resume">
     {{> basics }}
     {{> skills }}
